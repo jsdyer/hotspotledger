@@ -2,7 +2,7 @@
   "schema": 1,
   "collector_version": 3,
   "status": "ready",
-  "captured_at": "2026-11-28T18:18:00Z",
+  "captured_at": "2026-11-29T12:31:35Z",
   "window_days": 30,
   "records": [
     {
@@ -1192,14 +1192,7 @@
       "id": "moudov",
       "name": "Mourning Dove",
       "scientific_name": "Zenaida macroura",
-      "west": {
-        "date": "2026-10-29 14:12",
-        "count": 1,
-        "checklist": "https://ebird.org/checklist/S406422331",
-        "notable": false,
-        "reviewed": false,
-        "valid": true
-      },
+      "west": null,
       "east": {
         "date": "2026-11-23 09:38",
         "count": 2,
@@ -2173,40 +2166,40 @@
   "sources": [
     {
       "url": "https://api.ebird.org/v2/ref/hotspot/CA-BC?fmt=json",
-      "retrieved_at": "2026-11-28T18:17:55Z",
-      "response_sha256": "92175c03468070d6058f1d05117266c09863f9824a52e2cef41ee52b0ce9e013",
+      "retrieved_at": "2026-11-29T12:31:31Z",
+      "response_sha256": "6610fc166977d72761815c1a35c85c6986bf68a411054f851b0df81df7fffed7",
       "rows": 6770
     },
     {
       "url": "https://api.ebird.org/v2/data/obs/L386761/recent?back=30&cat=species&maxResults=10000&includeProvisional=false&sort=date",
-      "retrieved_at": "2026-11-28T18:17:55Z",
-      "response_sha256": "16c5dbc0da4193423e8046d48563d449b4932b66eaa817cefb6b6941d8821a31",
-      "rows": 77,
+      "retrieved_at": "2026-11-29T12:31:31Z",
+      "response_sha256": "f96417f99dd5b8ca513a237c0c22d428029b2546b4bebc86e2695b3ad797bc41",
+      "rows": 76,
       "feed": "recent",
       "scope": "exact hotspot",
       "hotspot_id": "L386761"
     },
     {
       "url": "https://api.ebird.org/v2/data/obs/CA-BC/recent/notable?back=30&maxResults=10000&detail=simple&hotspot=true",
-      "retrieved_at": "2026-11-28T18:17:57Z",
-      "response_sha256": "a1329ffc612b759281e8fdba879b086d3d446b31d6137d21ce880eeff5c112b8",
-      "rows": 1894,
+      "retrieved_at": "2026-11-29T12:31:33Z",
+      "response_sha256": "0a042b580904743224bbdd8a6a33fa3ff4482bdf633cf1d8cf7bab4ebddae05d",
+      "rows": 1991,
       "feed": "notable",
       "scope": "province filtered to exact hotspot",
       "region": "CA-BC",
       "hotspot_id": "L386761",
       "retained_rows": 0,
-      "excluded_other_locations": 1894
+      "excluded_other_locations": 1991
     },
     {
       "url": "https://api.ebird.org/v2/ref/hotspot/CA-NS?fmt=json",
-      "retrieved_at": "2026-11-28T18:17:58Z",
-      "response_sha256": "bba9207e0bd4a5991042f2b9ec597b6a82d6edb2516ad3646db71a430b09bde8",
-      "rows": 1696
+      "retrieved_at": "2026-11-29T12:31:33Z",
+      "response_sha256": "9230688c424dadde7bc5614056cb20dd978df19fbb7ffd608f535c1e1453b073",
+      "rows": 1697
     },
     {
       "url": "https://api.ebird.org/v2/data/obs/L151222/recent?back=30&cat=species&maxResults=10000&includeProvisional=false&sort=date",
-      "retrieved_at": "2026-11-28T18:17:58Z",
+      "retrieved_at": "2026-11-29T12:31:34Z",
       "response_sha256": "2d184683e5ed2b7b69222c1cff3ce4cc585dcd129b734b3867795fc6b8654fde",
       "rows": 95,
       "feed": "recent",
@@ -2215,15 +2208,15 @@
     },
     {
       "url": "https://api.ebird.org/v2/data/obs/CA-NS/recent/notable?back=30&maxResults=10000&detail=simple&hotspot=true",
-      "retrieved_at": "2026-11-28T18:18:00Z",
-      "response_sha256": "f87b98b7b71928fe7ebdc905c578469b3f888766b21a27b360a984f161a6d48f",
-      "rows": 783,
+      "retrieved_at": "2026-11-29T12:31:35Z",
+      "response_sha256": "3d191dd650623af92bdab93ea205a586f35eaa3dc5b380b4b1b46ca119c012e2",
+      "rows": 794,
       "feed": "notable",
       "scope": "province filtered to exact hotspot",
       "region": "CA-NS",
       "hotspot_id": "L151222",
       "retained_rows": 18,
-      "excluded_other_locations": 765
+      "excluded_other_locations": 776
     }
   ],
   "attribution": "Derived from eBird.org, Cornell Lab of Ornithology, and its contributors.",
