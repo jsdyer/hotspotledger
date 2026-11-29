@@ -89,5 +89,12 @@
     "sha256": "35e7abea9a5ae6d5cf39b1565ca00bcf3ee23fdee002a5fcebc6996731202624",
     "count": 134,
     "window_days": 30
+  },
+  {
+    "captured_at": "2026-11-29T18:45:13Z",
+    "file": "archive/20261129T184513Z-0c15a0e9cf29.json",
+    "sha256": "0c15a0e9cf29d122c559ebdab1dd6f4c858460df8705c4cd4c4b8da08b5d4293",
+    "count": 134,
+    "window_days": 30
   }
 ]
