@@ -2,7 +2,7 @@
   "schema": 1,
   "collector_version": 3,
   "status": "ready",
-  "captured_at": "2026-11-30T23:28:45Z",
+  "captured_at": "2026-12-01T12:29:33Z",
   "window_days": 30,
   "records": [
     {
@@ -14,10 +14,17 @@
         "count": 1,
         "checklist": "https://ebird.org/checklist/S414268147",
         "notable": false,
-        "reviewed": false,
+        "reviewed": true,
         "valid": true
       },
-      "east": null
+      "east": {
+        "date": "2026-11-29",
+        "count": 1,
+        "checklist": "https://ebird.org/checklist/S414252971",
+        "notable": true,
+        "reviewed": true,
+        "valid": true
+      }
     },
     {
       "id": "ambduc",
@@ -2215,14 +2222,14 @@
   "sources": [
     {
       "url": "https://api.ebird.org/v2/ref/hotspot/CA-BC?fmt=json",
-      "retrieved_at": "2026-11-30T23:28:26Z",
-      "response_sha256": "fc8585e037820fffd1385f4574ebe83aaf90a7b23b52bbcd360271485bceca6d",
+      "retrieved_at": "2026-12-01T12:29:20Z",
+      "response_sha256": "e7fa99f99b7a0931b7e535e9e611a69c367ffbdae892dc37c4105ab7f36148cf",
       "rows": 6770
     },
     {
       "url": "https://api.ebird.org/v2/data/obs/L386761/recent?back=30&cat=species&maxResults=10000&includeProvisional=false&sort=date",
-      "retrieved_at": "2026-11-30T23:28:28Z",
-      "response_sha256": "3e9f584cec24be2c7b01ee0c998bb797b5948da66c86fe32cc27bbf148708f78",
+      "retrieved_at": "2026-12-01T12:29:21Z",
+      "response_sha256": "6c440a37f417af59029f603e25275acfd692c009604ae36de21db62838bec1f9",
       "rows": 78,
       "feed": "recent",
       "scope": "exact hotspot",
@@ -2230,42 +2237,42 @@
     },
     {
       "url": "https://api.ebird.org/v2/data/obs/CA-BC/recent/notable?back=30&maxResults=10000&detail=simple&hotspot=true",
-      "retrieved_at": "2026-11-30T23:28:29Z",
-      "response_sha256": "5a975f34bf758636fe016e9f454bb4897fa3faa8e4495b8cef663dc089cb62ed",
-      "rows": 1856,
+      "retrieved_at": "2026-12-01T12:29:29Z",
+      "response_sha256": "aac22d35fea9e12299dc19a8430e3ed4092dc07b3a16d19c9178782e801ce304",
+      "rows": 1863,
       "feed": "notable",
       "scope": "province filtered to exact hotspot",
       "region": "CA-BC",
       "hotspot_id": "L386761",
       "retained_rows": 0,
-      "excluded_other_locations": 1856
+      "excluded_other_locations": 1863
     },
     {
       "url": "https://api.ebird.org/v2/ref/hotspot/CA-NS?fmt=json",
-      "retrieved_at": "2026-11-30T23:28:30Z",
-      "response_sha256": "c1ec845c346077e2d1f1710387b270cdfb22da869c897768d92b4e0aac9e8e6a",
+      "retrieved_at": "2026-12-01T12:29:30Z",
+      "response_sha256": "9ed6e69701043ff6e161e317c2b827010531f60a768a324062d7a561a32fedc2",
       "rows": 1697
     },
     {
       "url": "https://api.ebird.org/v2/data/obs/L151222/recent?back=30&cat=species&maxResults=10000&includeProvisional=false&sort=date",
-      "retrieved_at": "2026-11-30T23:28:35Z",
-      "response_sha256": "132b34da3f64ed829856dd471f6556a44f36ebb39824cf3d416407e4616f2682",
-      "rows": 96,
+      "retrieved_at": "2026-12-01T12:29:31Z",
+      "response_sha256": "86b064d722bc68b81124197a2382983c3709e0bb6f04a6615e37c5ef45999e59",
+      "rows": 97,
       "feed": "recent",
       "scope": "exact hotspot",
       "hotspot_id": "L151222"
     },
     {
       "url": "https://api.ebird.org/v2/data/obs/CA-NS/recent/notable?back=30&maxResults=10000&detail=simple&hotspot=true",
-      "retrieved_at": "2026-11-30T23:28:45Z",
-      "response_sha256": "27746730cc54cc7d98cb2409287cc0c63415ee6a0c220cd92fd8c3955566acc7",
-      "rows": 787,
+      "retrieved_at": "2026-12-01T12:29:33Z",
+      "response_sha256": "c8d669ae00c8e7ece2228c8b7ee45f8ada0e5572728fec3b65b029767bd4ac73",
+      "rows": 785,
       "feed": "notable",
       "scope": "province filtered to exact hotspot",
       "region": "CA-NS",
       "hotspot_id": "L151222",
       "retained_rows": 22,
-      "excluded_other_locations": 765
+      "excluded_other_locations": 763
     }
   ],
   "attribution": "Derived from eBird.org, Cornell Lab of Ornithology, and its contributors.",
