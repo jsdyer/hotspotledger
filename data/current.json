@@ -2,7 +2,7 @@
   "schema": 1,
   "collector_version": 3,
   "status": "ready",
-  "captured_at": "2026-12-01T12:29:33Z",
+  "captured_at": "2026-12-02T08:05:13Z",
   "window_days": 30,
   "records": [
     {
@@ -2169,20 +2169,6 @@
       }
     },
     {
-      "id": "wooduc",
-      "name": "Wood Duck",
-      "scientific_name": "Aix sponsa",
-      "west": {
-        "date": "2026-11-01 10:29",
-        "count": 2,
-        "checklist": "https://ebird.org/checklist/S407355760",
-        "notable": false,
-        "reviewed": false,
-        "valid": true
-      },
-      "east": null
-    },
-    {
       "id": "yerwar",
       "name": "Yellow-rumped Warbler",
       "scientific_name": "Setophaga coronata",
@@ -2222,40 +2208,40 @@
   "sources": [
     {
       "url": "https://api.ebird.org/v2/ref/hotspot/CA-BC?fmt=json",
-      "retrieved_at": "2026-12-01T12:29:20Z",
-      "response_sha256": "e7fa99f99b7a0931b7e535e9e611a69c367ffbdae892dc37c4105ab7f36148cf",
-      "rows": 6770
+      "retrieved_at": "2026-12-02T08:05:08Z",
+      "response_sha256": "a7a861626152e7395071287454f65c44489d873dfb35cae090e2eb7da540b79b",
+      "rows": 6772
     },
     {
       "url": "https://api.ebird.org/v2/data/obs/L386761/recent?back=30&cat=species&maxResults=10000&includeProvisional=false&sort=date",
-      "retrieved_at": "2026-12-01T12:29:21Z",
-      "response_sha256": "6c440a37f417af59029f603e25275acfd692c009604ae36de21db62838bec1f9",
-      "rows": 78,
+      "retrieved_at": "2026-12-02T08:05:08Z",
+      "response_sha256": "5833f09d00788dd4094e0dc2ff308114db6deffc095ca7bf1eb6bf760375e840",
+      "rows": 77,
       "feed": "recent",
       "scope": "exact hotspot",
       "hotspot_id": "L386761"
     },
     {
       "url": "https://api.ebird.org/v2/data/obs/CA-BC/recent/notable?back=30&maxResults=10000&detail=simple&hotspot=true",
-      "retrieved_at": "2026-12-01T12:29:29Z",
-      "response_sha256": "aac22d35fea9e12299dc19a8430e3ed4092dc07b3a16d19c9178782e801ce304",
-      "rows": 1863,
+      "retrieved_at": "2026-12-02T08:05:10Z",
+      "response_sha256": "1ccf34d3eae8502d38bc791ad4af6bf0905d9ec7b911ece8bf80569cec94892d",
+      "rows": 1775,
       "feed": "notable",
       "scope": "province filtered to exact hotspot",
       "region": "CA-BC",
       "hotspot_id": "L386761",
       "retained_rows": 0,
-      "excluded_other_locations": 1863
+      "excluded_other_locations": 1775
     },
     {
       "url": "https://api.ebird.org/v2/ref/hotspot/CA-NS?fmt=json",
-      "retrieved_at": "2026-12-01T12:29:30Z",
-      "response_sha256": "9ed6e69701043ff6e161e317c2b827010531f60a768a324062d7a561a32fedc2",
+      "retrieved_at": "2026-12-02T08:05:11Z",
+      "response_sha256": "ec51a57214118acb24c2a6b3b691c1db65a5923e13298e242c8a6c1003ff782f",
       "rows": 1697
     },
     {
       "url": "https://api.ebird.org/v2/data/obs/L151222/recent?back=30&cat=species&maxResults=10000&includeProvisional=false&sort=date",
-      "retrieved_at": "2026-12-01T12:29:31Z",
+      "retrieved_at": "2026-12-02T08:05:12Z",
       "response_sha256": "86b064d722bc68b81124197a2382983c3709e0bb6f04a6615e37c5ef45999e59",
       "rows": 97,
       "feed": "recent",
@@ -2264,15 +2250,15 @@
     },
     {
       "url": "https://api.ebird.org/v2/data/obs/CA-NS/recent/notable?back=30&maxResults=10000&detail=simple&hotspot=true",
-      "retrieved_at": "2026-12-01T12:29:33Z",
-      "response_sha256": "c8d669ae00c8e7ece2228c8b7ee45f8ada0e5572728fec3b65b029767bd4ac73",
-      "rows": 785,
+      "retrieved_at": "2026-12-02T08:05:13Z",
+      "response_sha256": "7fee5594e758c7f3b458baf863781b3ffc5e565e60ac26db825ecd4aa02a1466",
+      "rows": 774,
       "feed": "notable",
       "scope": "province filtered to exact hotspot",
       "region": "CA-NS",
       "hotspot_id": "L151222",
       "retained_rows": 22,
-      "excluded_other_locations": 763
+      "excluded_other_locations": 752
     }
   ],
   "attribution": "Derived from eBird.org, Cornell Lab of Ornithology, and its contributors.",
