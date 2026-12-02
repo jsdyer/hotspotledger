@@ -2,7 +2,7 @@
   "schema": 1,
   "collector_version": 3,
   "status": "ready",
-  "captured_at": "2026-12-02T08:05:13Z",
+  "captured_at": "2026-12-02T12:36:57Z",
   "window_days": 30,
   "records": [
     {
@@ -2208,13 +2208,13 @@
   "sources": [
     {
       "url": "https://api.ebird.org/v2/ref/hotspot/CA-BC?fmt=json",
-      "retrieved_at": "2026-12-02T08:05:08Z",
-      "response_sha256": "a7a861626152e7395071287454f65c44489d873dfb35cae090e2eb7da540b79b",
+      "retrieved_at": "2026-12-02T12:36:52Z",
+      "response_sha256": "d829634a11830bd10c990f326d1505b97f6c68e543befaaa715e3f424ac80b9b",
       "rows": 6772
     },
     {
       "url": "https://api.ebird.org/v2/data/obs/L386761/recent?back=30&cat=species&maxResults=10000&includeProvisional=false&sort=date",
-      "retrieved_at": "2026-12-02T08:05:08Z",
+      "retrieved_at": "2026-12-02T12:36:53Z",
       "response_sha256": "5833f09d00788dd4094e0dc2ff308114db6deffc095ca7bf1eb6bf760375e840",
       "rows": 77,
       "feed": "recent",
@@ -2223,8 +2223,8 @@
     },
     {
       "url": "https://api.ebird.org/v2/data/obs/CA-BC/recent/notable?back=30&maxResults=10000&detail=simple&hotspot=true",
-      "retrieved_at": "2026-12-02T08:05:10Z",
-      "response_sha256": "1ccf34d3eae8502d38bc791ad4af6bf0905d9ec7b911ece8bf80569cec94892d",
+      "retrieved_at": "2026-12-02T12:36:54Z",
+      "response_sha256": "413e569c09cc7c048fc53b36a63cb51865bf5a7f47523675d4f74c054680f8c3",
       "rows": 1775,
       "feed": "notable",
       "scope": "province filtered to exact hotspot",
@@ -2235,13 +2235,13 @@
     },
     {
       "url": "https://api.ebird.org/v2/ref/hotspot/CA-NS?fmt=json",
-      "retrieved_at": "2026-12-02T08:05:11Z",
-      "response_sha256": "ec51a57214118acb24c2a6b3b691c1db65a5923e13298e242c8a6c1003ff782f",
+      "retrieved_at": "2026-12-02T12:36:55Z",
+      "response_sha256": "cc1f1afbba5f5b70f8227245eb0b352b0b677ffbcbbe1f1984ce83a39902e0b0",
       "rows": 1697
     },
     {
       "url": "https://api.ebird.org/v2/data/obs/L151222/recent?back=30&cat=species&maxResults=10000&includeProvisional=false&sort=date",
-      "retrieved_at": "2026-12-02T08:05:12Z",
+      "retrieved_at": "2026-12-02T12:36:56Z",
       "response_sha256": "86b064d722bc68b81124197a2382983c3709e0bb6f04a6615e37c5ef45999e59",
       "rows": 97,
       "feed": "recent",
@@ -2250,15 +2250,15 @@
     },
     {
       "url": "https://api.ebird.org/v2/data/obs/CA-NS/recent/notable?back=30&maxResults=10000&detail=simple&hotspot=true",
-      "retrieved_at": "2026-12-02T08:05:13Z",
-      "response_sha256": "7fee5594e758c7f3b458baf863781b3ffc5e565e60ac26db825ecd4aa02a1466",
-      "rows": 774,
+      "retrieved_at": "2026-12-02T12:36:57Z",
+      "response_sha256": "f4ec773871d3c58225d94965142318280b860bb5d7d59c813ed15196541400ef",
+      "rows": 775,
       "feed": "notable",
       "scope": "province filtered to exact hotspot",
       "region": "CA-NS",
       "hotspot_id": "L151222",
       "retained_rows": 22,
-      "excluded_other_locations": 752
+      "excluded_other_locations": 753
     }
   ],
   "attribution": "Derived from eBird.org, Cornell Lab of Ornithology, and its contributors.",
