@@ -2,7 +2,7 @@
   "schema": 1,
   "collector_version": 3,
   "status": "ready",
-  "captured_at": "2026-12-02T12:36:57Z",
+  "captured_at": "2026-12-03T12:31:27Z",
   "window_days": 30,
   "records": [
     {
@@ -553,20 +553,6 @@
         "date": "2026-11-30 07:31",
         "count": 87,
         "checklist": "https://ebird.org/checklist/S414213749",
-        "notable": false,
-        "reviewed": false,
-        "valid": true
-      }
-    },
-    {
-      "id": "comgol",
-      "name": "Common Goldeneye",
-      "scientific_name": "Bucephala clangula",
-      "west": null,
-      "east": {
-        "date": "2026-11-03 07:31",
-        "count": 2,
-        "checklist": "https://ebird.org/checklist/S407725242",
         "notable": false,
         "reviewed": false,
         "valid": true
@@ -1411,9 +1397,9 @@
       "scientific_name": "Stercorarius parasiticus",
       "west": null,
       "east": {
-        "date": "2026-11-08 07:34",
-        "count": 2,
-        "checklist": "https://ebird.org/checklist/S408990719",
+        "date": "2026-11-30 07:31",
+        "count": 1,
+        "checklist": "https://ebird.org/checklist/S414213749",
         "notable": true,
         "reviewed": true,
         "valid": true
@@ -2208,13 +2194,13 @@
   "sources": [
     {
       "url": "https://api.ebird.org/v2/ref/hotspot/CA-BC?fmt=json",
-      "retrieved_at": "2026-12-02T12:36:52Z",
-      "response_sha256": "d829634a11830bd10c990f326d1505b97f6c68e543befaaa715e3f424ac80b9b",
+      "retrieved_at": "2026-12-03T12:31:22Z",
+      "response_sha256": "aac9eb3ba263a954ee52ec8a9e74ad26b2b2ed7696919aec67a11a4c2f5359d8",
       "rows": 6772
     },
     {
       "url": "https://api.ebird.org/v2/data/obs/L386761/recent?back=30&cat=species&maxResults=10000&includeProvisional=false&sort=date",
-      "retrieved_at": "2026-12-02T12:36:53Z",
+      "retrieved_at": "2026-12-03T12:31:22Z",
       "response_sha256": "5833f09d00788dd4094e0dc2ff308114db6deffc095ca7bf1eb6bf760375e840",
       "rows": 77,
       "feed": "recent",
@@ -2223,42 +2209,42 @@
     },
     {
       "url": "https://api.ebird.org/v2/data/obs/CA-BC/recent/notable?back=30&maxResults=10000&detail=simple&hotspot=true",
-      "retrieved_at": "2026-12-02T12:36:54Z",
-      "response_sha256": "413e569c09cc7c048fc53b36a63cb51865bf5a7f47523675d4f74c054680f8c3",
-      "rows": 1775,
+      "retrieved_at": "2026-12-03T12:31:23Z",
+      "response_sha256": "28fbcc1f953b129441fa8a617ab700b69d354fce6e3932e75f5a49aaab47a52a",
+      "rows": 1759,
       "feed": "notable",
       "scope": "province filtered to exact hotspot",
       "region": "CA-BC",
       "hotspot_id": "L386761",
       "retained_rows": 0,
-      "excluded_other_locations": 1775
+      "excluded_other_locations": 1759
     },
     {
       "url": "https://api.ebird.org/v2/ref/hotspot/CA-NS?fmt=json",
-      "retrieved_at": "2026-12-02T12:36:55Z",
-      "response_sha256": "cc1f1afbba5f5b70f8227245eb0b352b0b677ffbcbbe1f1984ce83a39902e0b0",
+      "retrieved_at": "2026-12-03T12:31:25Z",
+      "response_sha256": "e6dbb979d1b0c66a2e1826dd5f2bbb4eda08093258c92aec967f44a44523d8e3",
       "rows": 1697
     },
     {
       "url": "https://api.ebird.org/v2/data/obs/L151222/recent?back=30&cat=species&maxResults=10000&includeProvisional=false&sort=date",
-      "retrieved_at": "2026-12-02T12:36:56Z",
-      "response_sha256": "86b064d722bc68b81124197a2382983c3709e0bb6f04a6615e37c5ef45999e59",
-      "rows": 97,
+      "retrieved_at": "2026-12-03T12:31:26Z",
+      "response_sha256": "f6e272e71e48879b51a2ac41373d5e5a43a437d9b51edf9290320640a1c88efc",
+      "rows": 96,
       "feed": "recent",
       "scope": "exact hotspot",
       "hotspot_id": "L151222"
     },
     {
       "url": "https://api.ebird.org/v2/data/obs/CA-NS/recent/notable?back=30&maxResults=10000&detail=simple&hotspot=true",
-      "retrieved_at": "2026-12-02T12:36:57Z",
-      "response_sha256": "f4ec773871d3c58225d94965142318280b860bb5d7d59c813ed15196541400ef",
-      "rows": 775,
+      "retrieved_at": "2026-12-03T12:31:27Z",
+      "response_sha256": "aaccc04a2dadb77ace555d914c59724f304eae9c0fe7d34f7bd9b5ff9859fd6b",
+      "rows": 783,
       "feed": "notable",
       "scope": "province filtered to exact hotspot",
       "region": "CA-NS",
       "hotspot_id": "L151222",
       "retained_rows": 22,
-      "excluded_other_locations": 753
+      "excluded_other_locations": 761
     }
   ],
   "attribution": "Derived from eBird.org, Cornell Lab of Ornithology, and its contributors.",
