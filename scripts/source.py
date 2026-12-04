@@ -15,19 +15,19 @@ API = 'https://api.ebird.org/v2'
 DOCS = 'https://documenter.getpostman.com/view/664302/S1ENwy59'
 TERMS = 'https://www.birds.cornell.edu/home/ebird-data-access-terms-of-use/'
 SITES = [
-    {'key':'west','label':'Iona Beach','region':'CA-BC','province':'British Columbia','coast':'Pacific','aliases':['Iona Island beach'],'match':'iona','bounds':[49.15,49.25,-123.25,-123.15]},
-    {'key':'east','label':'Hartlen Point','region':'CA-NS','province':'Nova Scotia','coast':'Atlantic','aliases':['Eastern Passage--Hartlen Point','Hartlen Point','Hartlen Point (General)'],'match':'hartlen','bounds':[44.55,44.65,-63.5,-63.4]},
-    {'key': 'ab', 'region': 'CA-AB', 'province': 'Alberta', 'city': 'Calgary', 'label': 'Inglewood Bird Sanctuary', 'match': 'inglewood', 'aliases': ['Inglewood Bird Sanctuary', 'Calgary--Inglewood Bird Sanctuary', 'Inglewood Bird Sanctuary (general)', 'Inglewood Bird Sanctuary (General)'], 'bounds': [50.99, 51.06, -114.04, -113.96]},
-    {'key': 'sk', 'region': 'CA-SK', 'province': 'Saskatchewan', 'city': 'Regina', 'label': 'Wascana Lake', 'match': 'wascana', 'aliases': ['Wascana Lake', 'Regina--Wascana Lake', 'Wascana Lake (general)', 'Wascana Lake (General)'], 'bounds': [50.4, 50.45, -104.64, -104.56]},
-    {'key': 'mb', 'region': 'CA-MB', 'province': 'Manitoba', 'city': 'Winnipeg', 'label': 'FortWhyte Alive', 'match': 'fortwhyte', 'aliases': ['FortWhyte Alive', 'Winnipeg--FortWhyte Alive', 'FortWhyte Alive (general)', 'FortWhyte Alive (General)'], 'bounds': [49.78, 49.86, -97.26, -97.17]},
-    {'key': 'on', 'region': 'CA-ON', 'province': 'Ontario', 'city': 'Toronto', 'label': 'High Park', 'match': 'high park', 'aliases': ['High Park', 'Toronto--High Park', 'High Park (general)', 'High Park (General)'], 'bounds': [43.63, 43.67, -79.49, -79.44]},
-    {'key': 'qc', 'region': 'CA-QC', 'province': 'Québec', 'city': 'Montréal', 'label': 'Parc des Rapides', 'match': 'rapides', 'aliases': ['Parc des Rapides', 'Montréal--Parc des Rapides', 'Parc des Rapides (general)', 'Parc des Rapides (General)'], 'bounds': [45.4, 45.45, -73.61, -73.55]},
-    {'key': 'nb', 'region': 'CA-NB', 'province': 'New Brunswick', 'city': 'Sackville', 'label': 'Sackville Waterfowl Park', 'match': 'waterfowl', 'aliases': ['Sackville Waterfowl Park', 'Sackville--Sackville Waterfowl Park', 'Sackville Waterfowl Park (general)', 'Sackville Waterfowl Park (General)'], 'bounds': [45.87, 45.94, -64.4, -64.33]},
-    {'key': 'pe', 'region': 'CA-PE', 'province': 'Prince Edward Island', 'city': 'Charlottetown', 'label': 'Victoria Park', 'match': 'victoria', 'aliases': ['Victoria Park', 'Charlottetown--Victoria Park', 'Victoria Park (general)', 'Victoria Park (General)'], 'bounds': [46.21, 46.25, -63.16, -63.12]},
-    {'key': 'nl', 'region': 'CA-NL', 'province': 'Newfoundland and Labrador', 'city': 'St. John’s', 'label': 'Quidi Vidi Lake', 'match': 'quidi', 'aliases': ['Quidi Vidi Lake', 'St. John’s--Quidi Vidi Lake', 'Quidi Vidi Lake (general)', 'Quidi Vidi Lake (General)'], 'bounds': [47.56, 47.61, -52.72, -52.66]},
-    {'key': 'yt', 'region': 'CA-YT', 'province': 'Yukon', 'city': 'Whitehorse', 'label': 'Quartz Road wetlands', 'match': 'quartz', 'aliases': ['Quartz Road wetlands', 'Whitehorse--Quartz Road wetlands', 'Quartz Road wetlands (general)', 'Quartz Road wetlands (General)'], 'bounds': [60.7, 60.76, -135.1, -135.03]},
-    {'key': 'nt', 'region': 'CA-NT', 'province': 'Northwest Territories', 'city': 'Yellowknife', 'label': 'Niven Lake', 'match': 'niven', 'aliases': ['Niven Lake', 'Yellowknife--Niven Lake', 'Niven Lake (general)', 'Niven Lake (General)'], 'bounds': [62.45, 62.49, -114.4, -114.34]},
-    {'key': 'nu', 'region': 'CA-NU', 'province': 'Nunavut', 'city': 'Iqaluit', 'label': 'Sylvia Grinnell Territorial Park', 'match': 'grinnell', 'aliases': ['Sylvia Grinnell Territorial Park', 'Iqaluit--Sylvia Grinnell Territorial Park', 'Sylvia Grinnell Territorial Park (general)', 'Sylvia Grinnell Territorial Park (General)'], 'bounds': [63.72, 63.8, -68.65, -68.51]},
+    {'key': 'west', 'label': 'Iona Beach', 'region': 'CA-BC', 'province': 'British Columbia', 'coast': 'Pacific', 'match': 'iona', 'bounds': [49.15, 49.25, -123.25, -123.15], 'id': 'L386761', 'city': 'Richmond'},
+    {'key': 'east', 'label': 'Hartlen Point', 'region': 'CA-NS', 'province': 'Nova Scotia', 'coast': 'Atlantic', 'match': 'hartlen', 'bounds': [44.55, 44.65, -63.5, -63.4], 'id': 'L151222', 'city': 'Eastern Passage'},
+    {'key': 'ab', 'region': 'CA-AB', 'province': 'Alberta', 'city': 'Calgary', 'label': 'Inglewood Bird Sanctuary', 'match': 'inglewood', 'bounds': [50.99, 51.06, -114.04, -113.96], 'id': 'L161199'},
+    {'key': 'sk', 'region': 'CA-SK', 'province': 'Saskatchewan', 'city': 'Regina', 'label': 'Wascana Lake', 'match': 'wascana', 'bounds': [50.4, 50.45, -104.64, -104.56], 'id': 'L2239509'},
+    {'key': 'mb', 'region': 'CA-MB', 'province': 'Manitoba', 'city': 'Winnipeg', 'label': 'FortWhyte Alive', 'match': 'fortwhyte', 'bounds': [49.78, 49.86, -97.26, -97.17], 'id': 'L189097'},
+    {'key': 'on', 'region': 'CA-ON', 'province': 'Ontario', 'city': 'Toronto', 'label': 'High Park', 'match': 'high park', 'bounds': [43.63, 43.67, -79.49, -79.44], 'id': 'L11'},
+    {'key': 'qc', 'region': 'CA-QC', 'province': 'Québec', 'city': 'Montréal', 'label': 'Parc des Rapides', 'match': 'rapides', 'bounds': [45.4, 45.45, -73.61, -73.55], 'id': 'L351551'},
+    {'key': 'nb', 'region': 'CA-NB', 'province': 'New Brunswick', 'city': 'Sackville', 'label': 'Sackville Waterfowl Park', 'match': 'waterfowl', 'bounds': [45.87, 45.94, -64.4, -64.33], 'id': 'L285886'},
+    {'key': 'pe', 'region': 'CA-PE', 'province': 'Prince Edward Island', 'city': 'Charlottetown', 'label': 'Victoria Park', 'match': 'victoria', 'bounds': [46.21, 46.25, -63.16, -63.12], 'id': 'L4693338'},
+    {'key': 'nl', 'region': 'CA-NL', 'province': 'Newfoundland and Labrador', 'city': 'St. John’s', 'label': 'Quidi Vidi Lake', 'match': 'quidi', 'bounds': [47.56, 47.61, -52.72, -52.66], 'id': 'L353734'},
+    {'key': 'yt', 'region': 'CA-YT', 'province': 'Yukon', 'city': 'Whitehorse', 'label': 'Quartz Road marsh', 'match': 'quartz', 'bounds': [60.7, 60.76, -135.1, -135.03], 'id': 'L10043046'},
+    {'key': 'nt', 'region': 'CA-NT', 'province': 'Northwest Territories', 'city': 'Yellowknife', 'label': 'Niven Lake', 'match': 'niven', 'bounds': [62.45, 62.49, -114.4, -114.34], 'id': 'L346160'},
+    {'key': 'nu', 'region': 'CA-NU', 'province': 'Nunavut', 'city': 'Iqaluit', 'label': 'Iqaluit town', 'match': 'iqaluit', 'bounds': [63.72, 63.8, -68.65, -68.51], 'id': 'L346299'},
 ]
 LIMIT = 10000
 
@@ -38,9 +38,7 @@ def resolve_site(rows, site):
     if not isinstance(rows, list): raise ValueError('Invalid hotspot list')
     south,north,west,east = site['bounds']
     candidates = [r for r in rows if isinstance(r,dict) and site['match'] in r.get('locName','').lower() and south <= float(r.get('lat',999)) <= north and west <= float(r.get('lng',999)) <= east]
-    matches = [r for r in candidates if r['locName'].casefold() in [a.casefold() for a in site['aliases']]]
-    if site.get('id'):
-        matches = [r for r in candidates if r.get('locId') == site['id']]
+    matches = [r for r in candidates if r.get('locId') == site['id']]
     if len(matches) != 1:
         if not candidates:
             candidates=[r for r in rows if isinstance(r,dict) and south<=float(r.get('lat',999))<=north and west<=float(r.get('lng',999))<=east][:20]
