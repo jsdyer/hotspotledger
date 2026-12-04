@@ -1,13 +1,26 @@
 {
   "id": "hotspotledger",
   "title": "Hotspot Ledger",
-  "description": "Compare recent bird reports from Iona Beach and Hartlen Point, with a clear view of shared species and notable sightings.",
+  "description": "Pick two Canadian birding hotspots and compare recent eBird checklists. Find species reported at both places or just one.",
   "category": "places",
   "tags": [
     "birds",
     "eBird",
     "Canada",
-    "hotspots"
+    "hotspots",
+    "Iona Beach",
+    "Hartlen Point",
+    "Calgary",
+    "Regina",
+    "Winnipeg",
+    "Toronto",
+    "Montréal",
+    "Sackville",
+    "Charlottetown",
+    "St. John’s",
+    "Whitehorse",
+    "Yellowknife",
+    "Iqaluit"
   ],
   "icon": "map-pin",
   "url": "/hotspotledger/",
@@ -16,7 +29,7 @@
   "access": "browser",
   "data_info": {
     "mode": "snapshot",
-    "detail": "A daily derived eBird API comparison of the latest reports at Iona Beach and Hartlen Point within 30 days; not historical totals.",
+    "detail": "One public hotspot per province and territory. Daily captures keep the latest accepted report for each species in the 30-day window.",
     "cadence": "Daily"
   }
 }

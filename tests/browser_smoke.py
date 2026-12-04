@@ -49,7 +49,7 @@ def main():
         server=ThreadingHTTPServer(('127.0.0.1',0),partial(Quiet,directory=temp));threading.Thread(target=server.serve_forever,daemon=True).start()
         try:
             with sync_playwright() as p:
-                browser=p.chromium.launch();page=browser.new_page(viewport={'width':1280,'height':1000});errors=[];page.on('pageerror',lambda e:errors.append(str(e)))
+                browser=p.chromium.launch(executable_path=__import__('os').environ.get('CHROMIUM_BIN'));page=browser.new_page(viewport={'width':1280,'height':1000});errors=[];page.on('pageerror',lambda e:errors.append(str(e)))
                 base=f'http://127.0.0.1:{server.server_port}/hotspotledger/'
                 page.goto(base+'cache-primer.html')
                 page.wait_for_function('globalThis.__hotspotLegacyApp === true && globalThis.__hotspotLegacyModel === true')
@@ -63,6 +63,16 @@ def main():
                 expect(page.locator('#status')).not_to_contain_text('Loading')
                 assert page.evaluate('globalThis.__hotspotLegacyApp === undefined && globalThis.__hotspotLegacyModel === undefined'), 'The built page reused a legacy unversioned module'
                 assert not errors,errors
+                expanded=json.loads(json.dumps(sample))
+                expanded['sites'].append(dict(key='on',name='Ontario test park',url='https://ebird.org/hotspot/L3'))
+                expanded['records'][0]['on']=expanded['records'][0]['west']
+                page.locator('#import-file').set_input_files(dict(name='regions.json',mimeType='application/json',buffer=json.dumps(expanded).encode()))
+                page.locator('#west-site').select_option('on')
+                expect(page.locator('#west-heading')).to_have_text('Ontario test park')
+                assert page.locator('#rows tr').count()==1
+                page.set_viewport_size({'width':320,'height':800})
+                assert page.evaluate('document.documentElement.scrollWidth <= window.innerWidth')
+                page.set_viewport_size({'width':1280,'height':1000})
                 page.locator('#import-file').set_input_files({'name':'synthetic-test-only.json','mimeType':'application/json','buffer':json.dumps(sample).encode()})
                 expect(page.locator('#import-status')).to_contain_text('Opened synthetic-test-only.json')
                 expect(page.locator('#status')).to_contain_text('LOCAL FILE')

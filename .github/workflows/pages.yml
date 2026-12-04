@@ -38,6 +38,14 @@ jobs:
           from pathlib import Path
           path = Path('data/current.json')
           ready = path.exists() and json.loads(path.read_text()).get('status') == 'ready'
+          if ready:
+              import sys
+              sys.path.insert(0,'scripts')
+              from source import SITES
+              saved = json.loads(path.read_text())['sites']
+              ready = len(saved) == len(SITES) and all(
+                  s['key'] == r['key'] and s.get('id',r['id']) == r['id']
+                  for s,r in zip(SITES,saved))
           collect = os.environ['EVENT'] != 'pull_request' and (not ready or os.environ['EVENT'] in ('schedule', 'workflow_dispatch'))
           with open(os.environ['GITHUB_OUTPUT'], 'a') as f:
               f.write(f'collect={str(collect).lower()}\n')

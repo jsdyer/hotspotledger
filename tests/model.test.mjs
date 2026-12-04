@@ -1,4 +1,4 @@
-import test from 'node:test';import assert from 'node:assert/strict';import {validate,filterRows,summarize,toCSV,importText,parseCSV,csvCell} from '../web/model.mjs';
+import test from 'node:test';import assert from 'node:assert/strict';import {pair,validate,filterRows,summarize,toCSV,importText,parseCSV,csvCell} from '../web/model.mjs';
 const obs=(date,count=2,notable=false)=>({date,count,notable,checklist:'https://ebird.org/checklist/S123',reviewed:true,valid:true});
 const data={schema:1,status:'ready',captured_at:'2026-02-28T12:00:00Z',sites:[{key:'west'},{key:'east'}],records:[{id:'mallar3',name:'Mallard',scientific_name:'Anas platyrhynchos',west:obs('2026-02-27 08:00'),east:obs('2026-02-20',null)},{id:'sposan',name:'Spotted Sandpiper',scientific_name:'Actitis macularius',west:null,east:obs('2026-02-25',1,true)},{id:'amecro',name:'American Crow',scientific_name:'Corvus brachyrhynchos',west:obs('2026-02-01'),east:null}]};
 test('matching compares species codes and shorter windows change shared status',()=>{assert.deepEqual(summarize(filterRows(data)),{west:2,east:2,shared:1,notable:1});assert.equal(filterRows(data,{scope:'shared'}).length,1);assert.equal(filterRows(data,{scope:'shared',days:7}).length,0);assert.equal(filterRows(data,{scope:'west',days:7})[0].id,'mallar3');});
@@ -19,3 +19,15 @@ test('derived CSV retains null counts, flags, sources and collection date on rou
 test('import rejects duplicate identities, unsafe links, and invalid counts',()=>{assert.throws(()=>validate({...data,records:[data.records[0],data.records[0]]}),/duplicate/);assert.throws(()=>validate({...data,records:[{...data.records[0],west:{...obs('2026-02-27'),checklist:'javascript:alert(1)'}}]}),/checklist/);assert.throws(()=>validate({...data,records:[{...data.records[0],west:obs('2026-02-27',-1)}]}),/count/);});
 test('CSV handles quotes/newlines and neutralizes spreadsheet formulas',()=>{assert.equal(csvCell('=CMD()'),'"\'=CMD()"');const r={...data.records[0],name:'A "quoted",\nname'};assert.equal(importText(toCSV([r],data),'x.csv',data).records[0].name,r.name);assert.throws(()=>parseCSV('"bad'),/quote/);});
 test('uncollected dataset is explicit and stays empty',()=>{const d={...data,status:'awaiting_source',captured_at:null,records:[]};assert.equal(validate(d).records.length,0);assert.equal(filterRows(d).length,0);});
+
+test('independent pairs exclude unrelated birds and preserve site labels in CSV',()=>{
+ const more={...data,sites:[...data.sites,{key:'on',name:'Toronto',url:'https://ebird.org/hotspot/L3'}],records:[...data.records,{id:'bird',name:'Bird',scientific_name:'Bird bird',on:obs('2026-02-27')}]};
+ const view=pair(validate(more),'on','east');
+ assert.equal(view.records.length,3);
+ assert.equal(view.records.at(-1).west.count,2);
+ assert.throws(()=>pair(more,'on','on'));
+ const restored=importText(toCSV(view.records,view),'bird.csv',more);
+ assert.equal(restored.sites[0].name,'Toronto');
+ assert.equal(restored.sites[0].url,more.sites[2].url);
+ assert.equal(restored.sources.length,0);
+});
