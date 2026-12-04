@@ -165,6 +165,7 @@ def collect():
     if not key: raise RuntimeError('EBIRD_API_KEY is required for source collection; set the repository Actions secret. No source records have been invented.')
     client=Client(key); sites=[]; sources=[]; feeds={}
     unresolved=[]
+    alternatives={}
     for requested in SITES:
         rows,provenance=client.get('/ref/hotspot/'+requested['region'],{'fmt':'json'})
         try:
@@ -173,6 +174,9 @@ def collect():
             unresolved.append(str(exc))
             continue
         print(f"Matched {site['region']} {site['id']} {site['name']}",flush=True)
+        south,north,west,east=requested['bounds']
+        alternatives[site['id']]=[(r['locId'],r['locName']) for r in rows
+            if south<=r['lat']<=north and west<=r['lng']<=east and requested['match'] in r['locName'].lower()][:30]
         sites.append(site);sources.append(provenance)
     if unresolved:
         for message in unresolved: print(message,flush=True)
@@ -182,11 +186,14 @@ def collect():
         recent,p=client.get('/data/obs/'+site['id']+'/recent',{'back':30,'cat':'species','maxResults':LIMIT,'includeProvisional':'false','sort':'date'})
         p.update(feed='recent',scope='exact hotspot',hotspot_id=site['id'])
         if any(row.get('locId')!=site['id'] for row in recent):
-            raise ValueError('Recent feed scope mismatch for '+site['id'])
+            print('Grouped hotspot',site['id'],'nearby public alternatives',alternatives[site['id']],flush=True)
+            unresolved.append(site['id'])
+            continue
         sources.append(p)
         notable,p=client.get('/data/obs/'+site['reporting_area']+'/recent/notable',{'back':30,'maxResults':LIMIT,'detail':'simple','hotspot':'true'})
         retained=select_notable(notable,site)
         p.update(feed='notable',scope='region filtered to exact hotspot',region=site['reporting_area'],hotspot_id=site['id'],retained_rows=len(retained),excluded_other_locations=len(notable)-len(retained))
         sources.append(p); feeds[site['key']]=(recent,retained)
+    if unresolved: raise ValueError('Recent feed scope mismatch for '+', '.join(unresolved))
     payload={'schema':1,'collector_version':4,'status':'ready','captured_at':now(),'window_days':30,'records':derive(feeds,sites),'sites':sites,'sources':sources,'attribution':'Derived from eBird.org, Cornell Lab of Ornithology, and its contributors.','terms_url':TERMS,'coverage':'Only the latest accepted report per species at each exact hotspot within the previous 30 days. Notable means the species also occurs in the separate regional eBird notable feed after exact hotspot filtering in that window.','warnings':['Reporting effort differs. Missing means not returned in this source window, not absent. These are not seasonal or historical species totals.','A notable label is an eBird feed flag from a regional feed filtered to this exact hotspot, not a local rarity assessment. Regional feed coverage can omit other notable reports. It can refer to a different checklist for the same species in the window.','Observation times are the source’s local checklist time; collection times are UTC. Sensitive or restricted records may be excluded by eBird.']}
     save(payload)
