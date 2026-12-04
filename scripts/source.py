@@ -46,7 +46,10 @@ def resolve_site(rows, site):
         raise ValueError(f"Resolve {site['label']} exactly before collection; candidates: {detail or 'none'}")
     r = matches[0]
     if not re.fullmatch(r'L\d+',r.get('locId','')): raise ValueError('Invalid hotspot identity')
-    return {k:site[k] for k in ['key','label','region','province','coast','city'] if k in site} | {'id':r['locId'],'name':r['locName'],'url':'https://ebird.org/hotspot/'+r['locId']}
+    area = r.get('subnational2Code') or site['region']
+    if area != site['region'] and not re.fullmatch(site['region'] + r'-[A-Z0-9]+', area):
+        raise ValueError('Unexpected reporting area')
+    return {k:site[k] for k in ['key','label','region','province','coast','city'] if k in site} | {'reporting_area':area,'id':r['locId'],'name':r['locName'],'url':'https://ebird.org/hotspot/'+r['locId']}
 
 class Client:
     def __init__(self,key): self.key=key; self.last=0
@@ -64,12 +67,12 @@ class Client:
                 if len(result)>=LIMIT and '/obs/' in path: raise ValueError('Response reaches request cap; cannot claim complete coverage')
                 return result, {'url':url,'retrieved_at':now(),'response_sha256':hashlib.sha256(raw).hexdigest(),'rows':len(result)}
             except urllib.error.HTTPError as exc:
-                if exc.code == 429 and attempt < 2:
+                if exc.code in (429,500,502,503,504) and attempt < 2:
                     try: retry=float(exc.headers.get('Retry-After','5'))
                     except ValueError: retry=5
                     if retry>60: raise RuntimeError('eBird asked for a longer pause; retry on next scheduled run') from None
                     time.sleep(max(1,retry)); continue
-                raise RuntimeError(f'eBird request failed with HTTP {exc.code}; previous saved dataset is unchanged') from None
+                raise RuntimeError(f'eBird request for {path} failed with HTTP {exc.code}; previous saved dataset is unchanged') from None
             except (urllib.error.URLError,TimeoutError):
                 if attempt<2: time.sleep(2*(attempt+1)); continue
                 raise RuntimeError('eBird request failed; previous saved dataset is unchanged') from None
@@ -175,14 +178,15 @@ def collect():
         for message in unresolved: print(message,flush=True)
         raise ValueError('Review unresolved public hotspots before publishing')
     for site in sites:
+        print("Collecting",site["id"],site["reporting_area"],flush=True)
         recent,p=client.get('/data/obs/'+site['id']+'/recent',{'back':30,'cat':'species','maxResults':LIMIT,'includeProvisional':'false','sort':'date'})
         p.update(feed='recent',scope='exact hotspot',hotspot_id=site['id'])
         if any(row.get('locId')!=site['id'] for row in recent):
             raise ValueError('Recent feed scope mismatch for '+site['id'])
         sources.append(p)
-        notable,p=client.get('/data/obs/'+site['region']+'/recent/notable',{'back':30,'maxResults':LIMIT,'detail':'simple','hotspot':'true'})
+        notable,p=client.get('/data/obs/'+site['reporting_area']+'/recent/notable',{'back':30,'maxResults':LIMIT,'detail':'simple','hotspot':'true'})
         retained=select_notable(notable,site)
-        p.update(feed='notable',scope='region filtered to exact hotspot',region=site['region'],hotspot_id=site['id'],retained_rows=len(retained),excluded_other_locations=len(notable)-len(retained))
+        p.update(feed='notable',scope='region filtered to exact hotspot',region=site['reporting_area'],hotspot_id=site['id'],retained_rows=len(retained),excluded_other_locations=len(notable)-len(retained))
         sources.append(p); feeds[site['key']]=(recent,retained)
     payload={'schema':1,'collector_version':4,'status':'ready','captured_at':now(),'window_days':30,'records':derive(feeds,sites),'sites':sites,'sources':sources,'attribution':'Derived from eBird.org, Cornell Lab of Ornithology, and its contributors.','terms_url':TERMS,'coverage':'Only the latest accepted report per species at each exact hotspot within the previous 30 days. Notable means the species also occurs in the separate regional eBird notable feed after exact hotspot filtering in that window.','warnings':['Reporting effort differs. Missing means not returned in this source window, not absent. These are not seasonal or historical species totals.','A notable label is an eBird feed flag from a regional feed filtered to this exact hotspot, not a local rarity assessment. Regional feed coverage can omit other notable reports. It can refer to a different checklist for the same species in the window.','Observation times are the source’s local checklist time; collection times are UTC. Sensitive or restricted records may be excluded by eBird.']}
     save(payload)

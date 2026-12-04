@@ -17,6 +17,10 @@ class SourceTests(unittest.TestCase):
         rows=[{'locId':'L386761','locName':'Iona Island beach','lat':49.22,'lng':-123.21}]
         self.assertEqual(resolve_site(rows,SITES[0])['id'],'L386761')
         with self.assertRaisesRegex(ValueError,'Resolve'):resolve_site(rows*2,SITES[0])
+        rows[0]['subnational2Code']='CA-BC-GV'
+        self.assertEqual(resolve_site(rows,SITES[0])['reporting_area'],'CA-BC-GV')
+        rows[0]['subnational2Code']='CA-ON-TO'
+        with self.assertRaisesRegex(ValueError,'reporting area'):resolve_site(rows,SITES[0])
         rows[0]['lat']=50
         with self.assertRaisesRegex(ValueError,'Resolve'):resolve_site(rows,SITES[0])
     def test_iona_beach_leaf_is_selected_instead_of_parent_group(self):
