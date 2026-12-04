@@ -2,7 +2,7 @@
   "schema": 1,
   "collector_version": 4,
   "status": "ready",
-  "captured_at": "2026-12-04T15:11:36Z",
+  "captured_at": "2026-12-04T19:14:48Z",
   "window_days": 30,
   "records": [
     {
@@ -131,9 +131,9 @@
         "valid": true
       },
       "mb": {
-        "date": "2026-11-24 13:04",
-        "count": 1,
-        "checklist": "https://ebird.org/checklist/S412904270",
+        "date": "2026-12-01 13:30",
+        "count": 2,
+        "checklist": "https://ebird.org/checklist/S414980110",
         "notable": false,
         "reviewed": false,
         "valid": true
@@ -311,7 +311,7 @@
         "date": "2026-11-09 11:14",
         "count": 6,
         "checklist": "https://ebird.org/checklist/S409348020",
-        "notable": false,
+        "notable": true,
         "reviewed": false,
         "valid": true
       },
@@ -671,9 +671,9 @@
       "west": null,
       "east": null,
       "ab": {
-        "date": "2026-11-29 13:59",
-        "count": 2,
-        "checklist": "https://ebird.org/checklist/S414103431",
+        "date": "2026-12-04 12:05",
+        "count": 3,
+        "checklist": "https://ebird.org/checklist/S414991816",
         "notable": false,
         "reviewed": false,
         "valid": true
@@ -795,9 +795,9 @@
       "west": null,
       "east": null,
       "ab": {
-        "date": "2026-12-03 11:00",
-        "count": 4,
-        "checklist": "https://ebird.org/checklist/S414846249",
+        "date": "2026-12-04 12:05",
+        "count": 1,
+        "checklist": "https://ebird.org/checklist/S414991816",
         "notable": false,
         "reviewed": false,
         "valid": true
@@ -848,9 +848,9 @@
         "valid": true
       },
       "ab": {
-        "date": "2026-12-03 11:00",
-        "count": 5,
-        "checklist": "https://ebird.org/checklist/S414846249",
+        "date": "2026-12-04 12:05",
+        "count": 3,
+        "checklist": "https://ebird.org/checklist/S414991816",
         "notable": false,
         "reviewed": false,
         "valid": true
@@ -1332,9 +1332,9 @@
         "valid": true
       },
       "ab": {
-        "date": "2026-12-03 11:00",
+        "date": "2026-12-04 12:05",
         "count": 20,
-        "checklist": "https://ebird.org/checklist/S414846249",
+        "checklist": "https://ebird.org/checklist/S414991816",
         "notable": false,
         "reviewed": false,
         "valid": true
@@ -1559,9 +1559,9 @@
         "valid": true
       },
       "ab": {
-        "date": "2026-12-02 13:30",
+        "date": "2026-12-04 12:05",
         "count": 1,
-        "checklist": "https://ebird.org/checklist/S414634518",
+        "checklist": "https://ebird.org/checklist/S414991816",
         "notable": false,
         "reviewed": false,
         "valid": true
@@ -1642,9 +1642,9 @@
         "valid": true
       },
       "mb": {
-        "date": "2026-11-24 13:04",
+        "date": "2026-12-01 13:30",
         "count": 1,
-        "checklist": "https://ebird.org/checklist/S412904270",
+        "checklist": "https://ebird.org/checklist/S414980110",
         "notable": false,
         "reviewed": false,
         "valid": true
@@ -1929,9 +1929,9 @@
         "valid": true
       },
       "ab": {
-        "date": "2026-12-02 13:30",
+        "date": "2026-12-04 12:05",
         "count": 1,
-        "checklist": "https://ebird.org/checklist/S414634518",
+        "checklist": "https://ebird.org/checklist/S414991816",
         "notable": false,
         "reviewed": false,
         "valid": true
@@ -2666,9 +2666,9 @@
       "west": null,
       "east": null,
       "ab": {
-        "date": "2026-12-03 11:00",
+        "date": "2026-12-04 12:05",
         "count": 1,
-        "checklist": "https://ebird.org/checklist/S414846249",
+        "checklist": "https://ebird.org/checklist/S414991816",
         "notable": false,
         "reviewed": false,
         "valid": true
@@ -2756,9 +2756,9 @@
       },
       "east": null,
       "ab": {
-        "date": "2026-11-26 09:37",
+        "date": "2026-11-29 09:00",
         "count": 1,
-        "checklist": "https://ebird.org/checklist/S413281183",
+        "checklist": "https://ebird.org/checklist/S414991349",
         "notable": false,
         "reviewed": false,
         "valid": true
@@ -3053,9 +3053,9 @@
         "valid": true
       },
       "ab": {
-        "date": "2026-12-03 11:00",
-        "count": 10,
-        "checklist": "https://ebird.org/checklist/S414846249",
+        "date": "2026-12-04 12:05",
+        "count": 6,
+        "checklist": "https://ebird.org/checklist/S414991816",
         "notable": false,
         "reviewed": false,
         "valid": true
@@ -3069,9 +3069,9 @@
         "valid": true
       },
       "mb": {
-        "date": "2026-11-29 10:50",
-        "count": 100,
-        "checklist": "https://ebird.org/checklist/S414034565",
+        "date": "2026-12-01 13:30",
+        "count": 64,
+        "checklist": "https://ebird.org/checklist/S414980110",
         "notable": false,
         "reviewed": false,
         "valid": true
@@ -4320,9 +4320,9 @@
         "valid": true
       },
       "ab": {
-        "date": "2026-12-01 12:53",
+        "date": "2026-12-04 12:05",
         "count": 3,
-        "checklist": "https://ebird.org/checklist/S414457796",
+        "checklist": "https://ebird.org/checklist/S414991816",
         "notable": false,
         "reviewed": false,
         "valid": true
@@ -4336,9 +4336,9 @@
         "valid": true
       },
       "mb": {
-        "date": "2026-11-29 09:23",
-        "count": 25,
-        "checklist": "https://ebird.org/checklist/S414012439",
+        "date": "2026-12-01 13:30",
+        "count": 47,
+        "checklist": "https://ebird.org/checklist/S414980110",
         "notable": false,
         "reviewed": false,
         "valid": true
@@ -4761,9 +4761,9 @@
       },
       "east": null,
       "ab": {
-        "date": "2026-12-02 13:30",
+        "date": "2026-12-04 12:05",
         "count": 1,
-        "checklist": "https://ebird.org/checklist/S414634518",
+        "checklist": "https://ebird.org/checklist/S414991816",
         "notable": false,
         "reviewed": false,
         "valid": true
@@ -5339,85 +5339,85 @@
   "sources": [
     {
       "url": "https://api.ebird.org/v2/ref/hotspot/CA-BC?fmt=json",
-      "retrieved_at": "2026-12-04T15:10:54Z",
+      "retrieved_at": "2026-12-04T19:14:07Z",
       "response_sha256": "a6e26c96350507a21c1ab6e8238840e9bf340b04fc4417ed6076868cd06694fd",
       "rows": 6772
     },
     {
       "url": "https://api.ebird.org/v2/ref/hotspot/CA-NS?fmt=json",
-      "retrieved_at": "2026-12-04T15:10:55Z",
+      "retrieved_at": "2026-12-04T19:14:08Z",
       "response_sha256": "68137aec3388eb630496bb0d0470425f324379e7fa8634f715a56f16998efc31",
       "rows": 1697
     },
     {
       "url": "https://api.ebird.org/v2/ref/hotspot/CA-AB?fmt=json",
-      "retrieved_at": "2026-12-04T15:10:56Z",
+      "retrieved_at": "2026-12-04T19:14:09Z",
       "response_sha256": "3e5fcae3981b26d6dda065a5c78a3f9e37839db0914131273ddeb7a7db870700",
       "rows": 1814
     },
     {
       "url": "https://api.ebird.org/v2/ref/hotspot/CA-SK?fmt=json",
-      "retrieved_at": "2026-12-04T15:10:57Z",
+      "retrieved_at": "2026-12-04T19:14:10Z",
       "response_sha256": "180f7e88c72f752758701d222f1218668164b4e80f882d670952eae78cc866ca",
       "rows": 1095
     },
     {
       "url": "https://api.ebird.org/v2/ref/hotspot/CA-MB?fmt=json",
-      "retrieved_at": "2026-12-04T15:10:58Z",
+      "retrieved_at": "2026-12-04T19:14:11Z",
       "response_sha256": "e61650fb20315fe6c36c13c7142e0b2dabe3ad528e43652b9fea4b7cb42abd33",
       "rows": 304
     },
     {
       "url": "https://api.ebird.org/v2/ref/hotspot/CA-ON?fmt=json",
-      "retrieved_at": "2026-12-04T15:10:59Z",
+      "retrieved_at": "2026-12-04T19:14:13Z",
       "response_sha256": "2b035bd253f9c5cae852d1b8195aabee988fd9f94052635d48e60d0fa0721be8",
       "rows": 7787
     },
     {
       "url": "https://api.ebird.org/v2/ref/hotspot/CA-QC?fmt=json",
-      "retrieved_at": "2026-12-04T15:11:01Z",
+      "retrieved_at": "2026-12-04T19:14:14Z",
       "response_sha256": "f9e400c4e900b658fb822e599db3fa7bcf49e1a118e5f94ca638e0bb818a499e",
       "rows": 5154
     },
     {
       "url": "https://api.ebird.org/v2/ref/hotspot/CA-NB?fmt=json",
-      "retrieved_at": "2026-12-04T15:11:02Z",
+      "retrieved_at": "2026-12-04T19:14:14Z",
       "response_sha256": "74f3f4f5a1a4f1da0923e723c8a2b32e08e40f8e5c6752d35e8211d68d7bf15f",
       "rows": 638
     },
     {
       "url": "https://api.ebird.org/v2/ref/hotspot/CA-PE?fmt=json",
-      "retrieved_at": "2026-12-04T15:11:03Z",
+      "retrieved_at": "2026-12-04T19:14:15Z",
       "response_sha256": "f1c9ed306a9c3830dfde37d381d9df9753d54ba83ae2ea28c132ae87ed084f59",
       "rows": 153
     },
     {
       "url": "https://api.ebird.org/v2/ref/hotspot/CA-NL?fmt=json",
-      "retrieved_at": "2026-12-04T15:11:04Z",
+      "retrieved_at": "2026-12-04T19:14:17Z",
       "response_sha256": "606c7745508ac75f4c4cba025b674968072d09a584c838fa526aa1b01468877f",
       "rows": 2638
     },
     {
       "url": "https://api.ebird.org/v2/ref/hotspot/CA-YT?fmt=json",
-      "retrieved_at": "2026-12-04T15:11:05Z",
+      "retrieved_at": "2026-12-04T19:14:18Z",
       "response_sha256": "ef8a11abec26003fb0816322dfb4d1107cb82ebcbbd94a381affceda5d9ef400",
       "rows": 818
     },
     {
       "url": "https://api.ebird.org/v2/ref/hotspot/CA-NT?fmt=json",
-      "retrieved_at": "2026-12-04T15:11:06Z",
+      "retrieved_at": "2026-12-04T19:14:19Z",
       "response_sha256": "dde18bc10f407f304565261b55f1f5fe72fbff39dc7ec29e9cfeb526c4152ab9",
       "rows": 121
     },
     {
       "url": "https://api.ebird.org/v2/ref/hotspot/CA-NU?fmt=json",
-      "retrieved_at": "2026-12-04T15:11:07Z",
+      "retrieved_at": "2026-12-04T19:14:20Z",
       "response_sha256": "d689a155f9bc0677da4223a0069b0dfc4d9d779809f9a0c1675b2980ee2e3b83",
       "rows": 109
     },
     {
       "url": "https://api.ebird.org/v2/data/obs/L386761/recent?back=30&cat=species&maxResults=10000&includeProvisional=false&sort=date",
-      "retrieved_at": "2026-12-04T15:11:08Z",
+      "retrieved_at": "2026-12-04T19:14:21Z",
       "response_sha256": "5833f09d00788dd4094e0dc2ff308114db6deffc095ca7bf1eb6bf760375e840",
       "rows": 77,
       "feed": "recent",
@@ -5426,19 +5426,19 @@
     },
     {
       "url": "https://api.ebird.org/v2/data/obs/CA-BC-GV/recent/notable?back=30&maxResults=10000&detail=simple&hotspot=true",
-      "retrieved_at": "2026-12-04T15:11:09Z",
-      "response_sha256": "b83155b916818e618cb23d4e25d2f7b5fd32b5c5b64864abcb4643a858217c65",
-      "rows": 390,
+      "retrieved_at": "2026-12-04T19:14:22Z",
+      "response_sha256": "5784fb0ad31aa353f956ec7b0d2a4a8728f8803d7b82c37bc11e3d3394161b00",
+      "rows": 385,
       "feed": "notable",
       "scope": "region filtered to exact hotspot",
       "region": "CA-BC-GV",
       "hotspot_id": "L386761",
       "retained_rows": 0,
-      "excluded_other_locations": 390
+      "excluded_other_locations": 385
     },
     {
       "url": "https://api.ebird.org/v2/data/obs/L151222/recent?back=30&cat=species&maxResults=10000&includeProvisional=false&sort=date",
-      "retrieved_at": "2026-12-04T15:11:10Z",
+      "retrieved_at": "2026-12-04T19:14:23Z",
       "response_sha256": "f7052a313715142fd1990c6d48c06d4f3970117620297d504264ff5a2d779b2e",
       "rows": 96,
       "feed": "recent",
@@ -5447,20 +5447,20 @@
     },
     {
       "url": "https://api.ebird.org/v2/data/obs/CA-NS-HL/recent/notable?back=30&maxResults=10000&detail=simple&hotspot=true",
-      "retrieved_at": "2026-12-04T15:11:11Z",
-      "response_sha256": "e5a02ed9c0456d3638f117b4a6c2347bb4065147c3627827edd079bc680b0cde",
-      "rows": 405,
+      "retrieved_at": "2026-12-04T19:14:24Z",
+      "response_sha256": "dd1ce58dedfa1e6a5c94125d61513b489c753daabba96c7623a81b2b3efb676d",
+      "rows": 410,
       "feed": "notable",
       "scope": "region filtered to exact hotspot",
       "region": "CA-NS-HL",
       "hotspot_id": "L151222",
       "retained_rows": 22,
-      "excluded_other_locations": 383
+      "excluded_other_locations": 388
     },
     {
       "url": "https://api.ebird.org/v2/data/obs/L161199/recent?back=30&cat=species&maxResults=10000&includeProvisional=false&sort=date",
-      "retrieved_at": "2026-12-04T15:11:13Z",
-      "response_sha256": "8e3e8d6c758c359e099c2b5fb594d20daee22b066eec7fc848b14366d2299902",
+      "retrieved_at": "2026-12-04T19:14:26Z",
+      "response_sha256": "642b159f26e3addc1f68cba058d5e5b2715fe7c930a06b67327c6ecd78e0dd90",
       "rows": 50,
       "feed": "recent",
       "scope": "exact hotspot",
@@ -5468,19 +5468,19 @@
     },
     {
       "url": "https://api.ebird.org/v2/data/obs/CA-AB-SI/recent/notable?back=30&maxResults=10000&detail=simple&hotspot=true",
-      "retrieved_at": "2026-12-04T15:11:14Z",
-      "response_sha256": "98552bd1a041875d51187f7d55b4c93aa395bbd0e2d7330252180886fd540d23",
-      "rows": 181,
+      "retrieved_at": "2026-12-04T19:14:27Z",
+      "response_sha256": "f4213a1a1a2371da34455d47c90ed57c506dd5dde72457b5dc3bae28a2d3a19f",
+      "rows": 174,
       "feed": "notable",
       "scope": "region filtered to exact hotspot",
       "region": "CA-AB-SI",
       "hotspot_id": "L161199",
       "retained_rows": 16,
-      "excluded_other_locations": 165
+      "excluded_other_locations": 158
     },
     {
       "url": "https://api.ebird.org/v2/data/obs/L2239509/recent?back=30&cat=species&maxResults=10000&includeProvisional=false&sort=date",
-      "retrieved_at": "2026-12-04T15:11:15Z",
+      "retrieved_at": "2026-12-04T19:14:28Z",
       "response_sha256": "0ba5df8e14e19029f32c296e5d41b1b0e232aacb14b90362e36c4cebad454a81",
       "rows": 57,
       "feed": "recent",
@@ -5489,20 +5489,20 @@
     },
     {
       "url": "https://api.ebird.org/v2/data/obs/CA-SK-SI/recent/notable?back=30&maxResults=10000&detail=simple&hotspot=true",
-      "retrieved_at": "2026-12-04T15:11:16Z",
-      "response_sha256": "d76d69b7f9c655eac23b09d5d1f42cb2cda003329ef0ad88dccc6ee9df788082",
-      "rows": 210,
+      "retrieved_at": "2026-12-04T19:14:29Z",
+      "response_sha256": "1829f231bd8a277a2b7604af79f47c889bcd4c642c24226ecc3d270548579989",
+      "rows": 218,
       "feed": "notable",
       "scope": "region filtered to exact hotspot",
       "region": "CA-SK-SI",
       "hotspot_id": "L2239509",
       "retained_rows": 110,
-      "excluded_other_locations": 100
+      "excluded_other_locations": 108
     },
     {
       "url": "https://api.ebird.org/v2/data/obs/L189097/recent?back=30&cat=species&maxResults=10000&includeProvisional=false&sort=date",
-      "retrieved_at": "2026-12-04T15:11:17Z",
-      "response_sha256": "2942e9eb1c0500d48f16d0488e20a4ce395e204c87a2decf2db0819175cbacbd",
+      "retrieved_at": "2026-12-04T19:14:30Z",
+      "response_sha256": "4e738ad2d5e0c57930d081885039776fe56ca49ab817c27018bf289b883ca758",
       "rows": 36,
       "feed": "recent",
       "scope": "exact hotspot",
@@ -5510,19 +5510,19 @@
     },
     {
       "url": "https://api.ebird.org/v2/data/obs/CA-MB-EL/recent/notable?back=30&maxResults=10000&detail=simple&hotspot=true",
-      "retrieved_at": "2026-12-04T15:11:18Z",
-      "response_sha256": "ef6385b51f273be693558dac9f0afdf54fe2a201b13e76fc1f7638861378126f",
-      "rows": 20,
+      "retrieved_at": "2026-12-04T19:14:31Z",
+      "response_sha256": "f2144d51dcd34c63b42a78c587600b943f2c5e4912e62cee4d134d33e643d6a7",
+      "rows": 19,
       "feed": "notable",
       "scope": "region filtered to exact hotspot",
       "region": "CA-MB-EL",
       "hotspot_id": "L189097",
-      "retained_rows": 6,
-      "excluded_other_locations": 14
+      "retained_rows": 7,
+      "excluded_other_locations": 12
     },
     {
       "url": "https://api.ebird.org/v2/data/obs/L1794274/recent?back=30&cat=species&maxResults=10000&includeProvisional=false&sort=date",
-      "retrieved_at": "2026-12-04T15:11:19Z",
+      "retrieved_at": "2026-12-04T19:14:32Z",
       "response_sha256": "ca019895726d0ba3340e643795c37e227180ca8cde7014ca5e266387f2226002",
       "rows": 34,
       "feed": "recent",
@@ -5531,19 +5531,19 @@
     },
     {
       "url": "https://api.ebird.org/v2/data/obs/CA-ON-TO/recent/notable?back=30&maxResults=10000&detail=simple&hotspot=true",
-      "retrieved_at": "2026-12-04T15:11:20Z",
-      "response_sha256": "22fc34e94f15bdf1d5ced4bd00de7b26e07712aa8b7c3bc3cb88f488160cb20a",
-      "rows": 352,
+      "retrieved_at": "2026-12-04T19:14:33Z",
+      "response_sha256": "22c476a64f950477cdba7a286d029c1654936064a46e4f9ea0cd38f7c722cbdd",
+      "rows": 355,
       "feed": "notable",
       "scope": "region filtered to exact hotspot",
       "region": "CA-ON-TO",
       "hotspot_id": "L1794274",
       "retained_rows": 0,
-      "excluded_other_locations": 352
+      "excluded_other_locations": 355
     },
     {
       "url": "https://api.ebird.org/v2/data/obs/L351551/recent?back=30&cat=species&maxResults=10000&includeProvisional=false&sort=date",
-      "retrieved_at": "2026-12-04T15:11:21Z",
+      "retrieved_at": "2026-12-04T19:14:34Z",
       "response_sha256": "fa2a1729ffe8483594de906a2689865ebba65bc1fc7dd085d37262eec82bdc87",
       "rows": 56,
       "feed": "recent",
@@ -5552,19 +5552,19 @@
     },
     {
       "url": "https://api.ebird.org/v2/data/obs/CA-QC-MR/recent/notable?back=30&maxResults=10000&detail=simple&hotspot=true",
-      "retrieved_at": "2026-12-04T15:11:22Z",
-      "response_sha256": "763c28140058a885f0ff73e49e7351a6b338abe89e7e0250d09b9303caf54259",
-      "rows": 475,
+      "retrieved_at": "2026-12-04T19:14:35Z",
+      "response_sha256": "e54cb4babfdd4bf9fb7f7c5e5fd4d063bba373626c0f924459754afac7bae464",
+      "rows": 486,
       "feed": "notable",
       "scope": "region filtered to exact hotspot",
       "region": "CA-QC-MR",
       "hotspot_id": "L351551",
       "retained_rows": 1,
-      "excluded_other_locations": 474
+      "excluded_other_locations": 485
     },
     {
       "url": "https://api.ebird.org/v2/data/obs/L285886/recent?back=30&cat=species&maxResults=10000&includeProvisional=false&sort=date",
-      "retrieved_at": "2026-12-04T15:11:24Z",
+      "retrieved_at": "2026-12-04T19:14:36Z",
       "response_sha256": "40b6364e89b43c93b5a306ab6af742e236c50343dc68dfd6b35371755222f320",
       "rows": 38,
       "feed": "recent",
@@ -5573,8 +5573,8 @@
     },
     {
       "url": "https://api.ebird.org/v2/data/obs/CA-NB-WE/recent/notable?back=30&maxResults=10000&detail=simple&hotspot=true",
-      "retrieved_at": "2026-12-04T15:11:25Z",
-      "response_sha256": "9b55774570e1a27ece0d129ef442b76b1a0f8a08f789d6481bcec266521ec6b6",
+      "retrieved_at": "2026-12-04T19:14:37Z",
+      "response_sha256": "54ee2fee2f2b116be7a2e0ac71ceae8529dec803395ba4d3a960d0fb36bb9073",
       "rows": 37,
       "feed": "notable",
       "scope": "region filtered to exact hotspot",
@@ -5585,7 +5585,7 @@
     },
     {
       "url": "https://api.ebird.org/v2/data/obs/L4693338/recent?back=30&cat=species&maxResults=10000&includeProvisional=false&sort=date",
-      "retrieved_at": "2026-12-04T15:11:26Z",
+      "retrieved_at": "2026-12-04T19:14:39Z",
       "response_sha256": "a363daa75ec207269895a6c876c72b463d6d92f8410409e3833b11f1f1c06440",
       "rows": 38,
       "feed": "recent",
@@ -5594,7 +5594,7 @@
     },
     {
       "url": "https://api.ebird.org/v2/data/obs/CA-PE-QU/recent/notable?back=30&maxResults=10000&detail=simple&hotspot=true",
-      "retrieved_at": "2026-12-04T15:11:27Z",
+      "retrieved_at": "2026-12-04T19:14:40Z",
       "response_sha256": "78d6b3356e092ed786aafaf1719a21fc9c0782967d369d0cd6449efb6c9054ed",
       "rows": 3,
       "feed": "notable",
@@ -5606,7 +5606,7 @@
     },
     {
       "url": "https://api.ebird.org/v2/data/obs/L23176774/recent?back=30&cat=species&maxResults=10000&includeProvisional=false&sort=date",
-      "retrieved_at": "2026-12-04T15:11:28Z",
+      "retrieved_at": "2026-12-04T19:14:41Z",
       "response_sha256": "bc248dca968d03997c4413a722782f770b0c00ce990ce79bd23c8bb37bf35d2c",
       "rows": 16,
       "feed": "recent",
@@ -5615,19 +5615,19 @@
     },
     {
       "url": "https://api.ebird.org/v2/data/obs/CA-NL-ON/recent/notable?back=30&maxResults=10000&detail=simple&hotspot=true",
-      "retrieved_at": "2026-12-04T15:11:29Z",
-      "response_sha256": "2239620f3feaf0d5cda563b7cc5f5351e62983e864f1e00726c5988849ebfbef",
-      "rows": 316,
+      "retrieved_at": "2026-12-04T19:14:42Z",
+      "response_sha256": "0a4258d91201e12531b776208cd03ff4443cde815c740d68600b0cc1bc9df574",
+      "rows": 308,
       "feed": "notable",
       "scope": "region filtered to exact hotspot",
       "region": "CA-NL-ON",
       "hotspot_id": "L23176774",
       "retained_rows": 4,
-      "excluded_other_locations": 312
+      "excluded_other_locations": 304
     },
     {
       "url": "https://api.ebird.org/v2/data/obs/L10043046/recent?back=30&cat=species&maxResults=10000&includeProvisional=false&sort=date",
-      "retrieved_at": "2026-12-04T15:11:30Z",
+      "retrieved_at": "2026-12-04T19:14:43Z",
       "response_sha256": "bebde6d2ea7d342527a5efad85ae39a789221ad40070e8baed090cbabeccb96a",
       "rows": 13,
       "feed": "recent",
@@ -5636,8 +5636,8 @@
     },
     {
       "url": "https://api.ebird.org/v2/data/obs/CA-YT-YT/recent/notable?back=30&maxResults=10000&detail=simple&hotspot=true",
-      "retrieved_at": "2026-12-04T15:11:31Z",
-      "response_sha256": "ef1c6418cc88ceeadf05aa5dd3b236bba83fc1e6afca3d49b6129db30e2a993b",
+      "retrieved_at": "2026-12-04T19:14:44Z",
+      "response_sha256": "6ea06f6362a69950d1bb743d99af6358ce23b3449360b3a38e2ea8e85e139bda",
       "rows": 54,
       "feed": "notable",
       "scope": "region filtered to exact hotspot",
@@ -5648,7 +5648,7 @@
     },
     {
       "url": "https://api.ebird.org/v2/data/obs/L346160/recent?back=30&cat=species&maxResults=10000&includeProvisional=false&sort=date",
-      "retrieved_at": "2026-12-04T15:11:32Z",
+      "retrieved_at": "2026-12-04T19:14:45Z",
       "response_sha256": "37dc80924e67dfbf0d81786a536fc49027632901e8c2fe6a3112575a0c9d4263",
       "rows": 2,
       "feed": "recent",
@@ -5657,8 +5657,8 @@
     },
     {
       "url": "https://api.ebird.org/v2/data/obs/CA-NT-FS/recent/notable?back=30&maxResults=10000&detail=simple&hotspot=true",
-      "retrieved_at": "2026-12-04T15:11:34Z",
-      "response_sha256": "ad68429e78917dbd50db9219606d219db9d1a45f6511e68e99aa0f29e1f0e486",
+      "retrieved_at": "2026-12-04T19:14:46Z",
+      "response_sha256": "50b226823effa9119bf1063e7200f36a74f7b6104da1af130593df37a1ab62f4",
       "rows": 10,
       "feed": "notable",
       "scope": "region filtered to exact hotspot",
@@ -5669,7 +5669,7 @@
     },
     {
       "url": "https://api.ebird.org/v2/data/obs/L346299/recent?back=30&cat=species&maxResults=10000&includeProvisional=false&sort=date",
-      "retrieved_at": "2026-12-04T15:11:35Z",
+      "retrieved_at": "2026-12-04T19:14:47Z",
       "response_sha256": "c1dea2563584de2dce6bd1b95be3125bacf788fd237f3bba2d08dbe3bad896a6",
       "rows": 6,
       "feed": "recent",
@@ -5678,8 +5678,8 @@
     },
     {
       "url": "https://api.ebird.org/v2/data/obs/CA-NU-QK/recent/notable?back=30&maxResults=10000&detail=simple&hotspot=true",
-      "retrieved_at": "2026-12-04T15:11:36Z",
-      "response_sha256": "facd6533e1af4b43495e2190eea32e08c3183ecbf3b08a390b39b2ebad1da75d",
+      "retrieved_at": "2026-12-04T19:14:48Z",
+      "response_sha256": "98a7091685569cacb51fdd97a494ea2ab94e2c448b137dbddc72378de46ce02d",
       "rows": 13,
       "feed": "notable",
       "scope": "region filtered to exact hotspot",
