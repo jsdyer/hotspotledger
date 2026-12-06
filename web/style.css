@@ -10,3 +10,11 @@
 #pair-note:empty{display:none}
 #scope{max-width:100%}
 @media(max-width:760px){.coasts{grid-template-columns:minmax(0,1fr);gap:10px}.coast{padding:15px}.coast-bottom{margin:12px 0}.coast .site{font-size:18px}}
+
+:root{--ink:#233f39;--paper:#fff9eb;--line:#b3c5aa;--green:#e2efcf;--orange:#9e451e;--muted:#516451}
+.top{padding-block:.55rem;gap:.5rem}
+.top .brand{padding:.85rem 0 .85rem 3.4rem;background:url(favicon.svg) left center/2.8rem no-repeat}
+.hero{padding-block:1.25rem;gap:1rem}
+.hero h1{font-size:clamp(2.35rem,5.2vw,4.3rem);margin-bottom:.65rem}
+.hero .seal{width:140px;height:140px;min-width:140px;background:#f1f5dc}
+@media(max-width:520px){.top{letter-spacing:0}.top .brand span{display:none}.hero{padding-block:1rem}}
