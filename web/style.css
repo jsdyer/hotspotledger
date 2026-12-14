@@ -18,3 +18,11 @@
 .hero h1{font-size:clamp(2.35rem,5.2vw,4.3rem);margin-bottom:.65rem}
 .hero .seal{width:140px;height:140px;min-width:140px;background:#f1f5dc}
 @media(max-width:520px){.top{letter-spacing:0}.top .brand span{display:none}.hero{padding-block:1rem}}
+
+#ledger-title{scroll-margin-top:5rem}
+#listening{background:#fffefa;border:1px solid var(--line);border-top:0;padding:12px 18px;display:flex;align-items:center;gap:16px}
+#listening label{font-weight:600;display:flex;gap:9px;align-items:center;cursor:pointer;font-size:14px}
+#songs-only{width:18px;height:18px;margin:0;accent-color:var(--ink)}
+#listening p{flex:1;margin:0;color:var(--muted);font-size:12px}
+td .listen-link{font-weight:bold;color:#7d3b22;font-size:12px;padding:5px 0;white-space:normal}
+@media(max-width:700px){#listening{align-items:start;flex-direction:column;gap:6px;padding:12px}td .listen-link{font-size:11px}}

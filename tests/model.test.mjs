@@ -1,4 +1,4 @@
-import test from 'node:test';import assert from 'node:assert/strict';import {pair,validate,filterRows,summarize,toCSV,importText,parseCSV,csvCell} from '../web/model.mjs';
+import test from 'node:test';import assert from 'node:assert/strict';import {sitesForBird,songIndex,pair,validate,filterRows,summarize,toCSV,importText,parseCSV,csvCell} from '../web/model.mjs';
 const obs=(date,count=2,notable=false)=>({date,count,notable,checklist:'https://ebird.org/checklist/S123',reviewed:true,valid:true});
 const data={schema:1,status:'ready',captured_at:'2026-02-28T12:00:00Z',sites:[{key:'west'},{key:'east'}],records:[{id:'mallar3',name:'Mallard',scientific_name:'Anas platyrhynchos',west:obs('2026-02-27 08:00'),east:obs('2026-02-20',null)},{id:'sposan',name:'Spotted Sandpiper',scientific_name:'Actitis macularius',west:null,east:obs('2026-02-25',1,true)},{id:'amecro',name:'American Crow',scientific_name:'Corvus brachyrhynchos',west:obs('2026-02-01'),east:null}]};
 test('matching compares species codes and shorter windows change shared status',()=>{assert.deepEqual(summarize(filterRows(data)),{west:2,east:2,shared:1,notable:1});assert.equal(filterRows(data,{scope:'shared'}).length,1);assert.equal(filterRows(data,{scope:'shared',days:7}).length,0);assert.equal(filterRows(data,{scope:'west',days:7})[0].id,'mallar3');});
@@ -30,4 +30,18 @@ test('independent pairs exclude unrelated birds and preserve site labels in CSV'
  assert.equal(restored.sites[0].name,'Toronto');
  assert.equal(restored.sites[0].url,more.sites[2].url);
  assert.equal(restored.sources.length,0);
+});
+
+test('bird names pick reporting sites without changing the source order',()=>{
+  const extra={...data,sites:[...data.sites,{key:'on'}],records:[{...data.records[1],on:obs('2026-02-24')}]};
+  assert.deepEqual(sitesForBird(extra,'Actitis macularius'),['east','on']);
+  assert.deepEqual(sitesForBird(data,'Actitis macularius'),['east','west']);
+  assert.deepEqual(sitesForBird(data,'Unreported species'),['west','east']);
+});
+test('recording matches require the exact scientific name and dated inventory',()=>{
+  const index=songIndex({schema:1,checked_at:data.captured_at,species:['Anas platyrhynchos']});
+  assert.equal(index.names.has(data.records[0].scientific_name),true);
+  assert.equal(index.names.has(data.records[0].name),false);
+  assert.equal(songIndex({}),null);
+  assert.equal(songIndex({schema:1,checked_at:null,species:['test']}),null);
 });

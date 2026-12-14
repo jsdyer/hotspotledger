@@ -4,7 +4,12 @@ Compare public eBird reports at two selected Canadian hotspots. Open [Hotspot Le
 
 <!-- coolcode:guide -->
 Start with Iona Beach and Hartlen Point, or choose another pair. Select Reported at both to find birds the two places share. Change the window to seven days and open a checklist to see when someone last reported the species there. The page address remembers your two published hotspots.
+Choose Only birds with recordings, then Hear this species to compare sounds in Dawn Chorus.
 <!-- /coolcode:guide -->
+
+[Try the Common Loon](https://coolcode.ca/hotspotledger/?bird=Gavia+immer#ledger-title). A published species link uses the first two reporting sites where possible, or honours the selected public pair (`a`, `b`). Recent reports change. Clear the search if no match remains.
+
+The optional audio filter matches scientific names against the small same-origin [Dawn Chorus index](https://coolcode.ca/dawnchorus/data/species.json), built from its saved xeno-canto collection. The link carries the published scientific name and hotspot keys. Local imports disable this feature. When the index is unavailable the ledger still works. No audio is loaded here. Each recording has its own date, location, recordist and licence independent of the eBird report.
 
 Choose one public site per side. The daily collection covers one site in each province and territory. A quiet site can have zero returned reports. Older files retain their original two locations. A CSV saves only the displayed rows and identifies both locations, while a JSON download keeps all sites in the capture. Legacy CSV files refer to the original Iona and Hartlen pair.
 

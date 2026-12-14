@@ -66,3 +66,18 @@ export function importText(text,filename,base){
   });
   return validate({schema:1,window_days:30,sources:[],coverage:'Only the rows saved in this local CSV are available. Earlier filters may limit this comparison.',sites,status:'ready',captured_at:raw[0].captured_at,records,warnings:['Locally imported derived CSV. Its provenance has not been verified by this website.']});
 }
+
+// When no pair was supplied, show the first two reporting sites, then fill
+// from the normal directory order. Keep an explicit valid pair untouched.
+export function sitesForBird(snapshot,bird){
+  const record=snapshot.records.find(r=>r.scientific_name===bird);
+  const keys=snapshot.sites.map(site=>site.key);
+  if(!record)return keys.slice(0,2);
+  return [...keys.filter(key=>record[key]),...keys.filter(key=>!record[key])].slice(0,2);
+}
+export function songIndex(data){
+  if(data?.schema!==1||!Array.isArray(data.species)||data.species.length>2000||
+     !data.species.every(s=>typeof s==='string'&&s.length>0&&s.length<120)||
+     !/^\d{4}-\d{2}-\d{2}T/.test(data.checked_at)||!Number.isFinite(Date.parse(data.checked_at)))return null;
+  return {names:new Set(data.species),day:data.checked_at.slice(0,10)};
+}

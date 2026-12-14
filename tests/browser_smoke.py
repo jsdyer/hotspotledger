@@ -63,11 +63,27 @@ def main():
                 expect(page.locator('#status')).not_to_contain_text('Loading')
                 assert page.evaluate('globalThis.__hotspotLegacyApp === undefined && globalThis.__hotspotLegacyModel === undefined'), 'The built page reused a legacy unversioned module'
                 assert not errors,errors
+                # Serve independent fixtures for both halves of the handoff.
+                page.route('**/hotspotledger/data/current.json',lambda r:r.fulfill(json=sample))
+                page.route('**/dawnchorus/data/species.json',lambda r:r.fulfill(json=dict(schema=1,checked_at=sample['captured_at'],species=['Testus communis'])))
+                page.goto(base+'?bird=Testus+communis#ledger-title')
+                expect(page.locator('#rows tr')).to_have_count(1)
+                expect(page.locator('.listen-link')).to_have_attribute('href',base.replace('hotspotledger/','dawnchorus/?bird=Testus+communis&both=0&a=west&b=east#comparison-heading'))
+                page.locator('#reset').click()
+                assert 'bird=' not in page.url
+                expect(page.locator('#rows tr')).to_have_count(2)
+                page.locator('#songs-only').check()
+                expect(page.locator('#rows tr')).to_have_count(1)
+                page.unroute('**/hotspotledger/data/current.json')
+                page.unroute('**/dawnchorus/data/species.json')
+                page.goto(base)
+                expect(page.locator('#status')).not_to_contain_text('Loading')
                 expanded=json.loads(json.dumps(sample))
                 expanded['sites'].append(dict(key='on',name='Ontario test park',url='https://ebird.org/hotspot/L3'))
                 expanded['records'][0]['on']=expanded['records'][0]['west']
                 page.locator('#import-file').set_input_files(dict(name='regions.json',mimeType='application/json',buffer=json.dumps(expanded).encode()))
                 page.locator('#west-site').select_option('on')
+                expect(page.locator('#listening')).to_be_hidden()
                 expect(page.locator('#west-heading')).to_have_text('Ontario test park')
                 assert page.locator('#rows tr').count()==1
                 page.set_viewport_size({'width':320,'height':800})
