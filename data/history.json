@@ -432,5 +432,12 @@
     "sha256": "0f12b06d7ee0eae43265cfc0df24ab8c4d52f4b52aa14eadf27f6ca20f404952",
     "count": 151,
     "window_days": 30
+  },
+  {
+    "captured_at": "2026-12-24T12:31:21Z",
+    "file": "archive/20261224T123121Z-3403653315b6.json",
+    "sha256": "3403653315b698a1ed4060bf2c29ff8d0326dd70a449b695326dd8510f12d1aa",
+    "count": 151,
+    "window_days": 30
   }
 ]
