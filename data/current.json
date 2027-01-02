@@ -2,7 +2,7 @@
   "schema": 1,
   "collector_version": 4,
   "status": "ready",
-  "captured_at": "2027-01-01T18:20:49Z",
+  "captured_at": "2027-01-02T12:28:39Z",
   "window_days": 30,
   "records": [
     {
@@ -33,9 +33,9 @@
         "valid": true
       },
       "on": {
-        "date": "2026-12-30 15:53",
+        "date": "2027-01-01 16:16",
         "count": 2,
-        "checklist": "https://ebird.org/checklist/S421283817",
+        "checklist": "https://ebird.org/checklist/S422010140",
         "notable": false,
         "reviewed": false,
         "valid": true
@@ -70,9 +70,9 @@
       "name": "American Coot",
       "scientific_name": "Fulica americana",
       "west": {
-        "date": "2026-12-25 11:00",
-        "count": 1,
-        "checklist": "https://ebird.org/checklist/S419667027",
+        "date": "2027-01-01 15:30",
+        "count": 5,
+        "checklist": "https://ebird.org/checklist/S422038040",
         "notable": false,
         "reviewed": false,
         "valid": true
@@ -92,9 +92,9 @@
       "name": "American Crow",
       "scientific_name": "Corvus brachyrhynchos",
       "west": {
-        "date": "2026-12-25 11:00",
-        "count": 1,
-        "checklist": "https://ebird.org/checklist/S419667027",
+        "date": "2027-01-01 15:30",
+        "count": 2,
+        "checklist": "https://ebird.org/checklist/S422038040",
         "notable": false,
         "reviewed": false,
         "valid": true
@@ -108,9 +108,9 @@
         "valid": true
       },
       "ab": {
-        "date": "2026-12-31 12:14",
-        "count": 3,
-        "checklist": "https://ebird.org/checklist/S421541902",
+        "date": "2027-01-01 16:18",
+        "count": 1,
+        "checklist": "https://ebird.org/checklist/S422012456",
         "notable": false,
         "reviewed": false,
         "valid": true
@@ -124,9 +124,9 @@
         "valid": true
       },
       "mb": {
-        "date": "2026-12-29 14:25",
+        "date": "2027-01-01 14:28",
         "count": 1,
-        "checklist": "https://ebird.org/checklist/S420945801",
+        "checklist": "https://ebird.org/checklist/S422000609",
         "notable": false,
         "reviewed": false,
         "valid": true
@@ -186,9 +186,9 @@
       "scientific_name": "Spinus tristis",
       "west": null,
       "east": {
-        "date": "2026-12-31 10:32",
-        "count": 2,
-        "checklist": "https://ebird.org/checklist/S421633119",
+        "date": "2027-01-01 09:46",
+        "count": 40,
+        "checklist": "https://ebird.org/checklist/S422037442",
         "notable": false,
         "reviewed": false,
         "valid": true
@@ -286,9 +286,9 @@
       "scientific_name": "Anthus rubescens",
       "west": null,
       "east": {
-        "date": "2026-12-31 10:32",
-        "count": 7,
-        "checklist": "https://ebird.org/checklist/S421633119",
+        "date": "2027-01-01 09:46",
+        "count": 10,
+        "checklist": "https://ebird.org/checklist/S422037442",
         "notable": false,
         "reviewed": false,
         "valid": true
@@ -307,17 +307,17 @@
         "valid": true
       },
       "east": {
-        "date": "2026-12-27 09:38",
-        "count": 6,
-        "checklist": "https://ebird.org/checklist/S420212570",
+        "date": "2027-01-01 09:46",
+        "count": 1,
+        "checklist": "https://ebird.org/checklist/S422037442",
         "notable": false,
         "reviewed": false,
         "valid": true
       },
       "ab": {
-        "date": "2026-12-23 15:04",
-        "count": 1,
-        "checklist": "https://ebird.org/checklist/S419240160",
+        "date": "2027-01-01 15:23",
+        "count": 2,
+        "checklist": "https://ebird.org/checklist/S422012468",
         "notable": false,
         "reviewed": false,
         "valid": true
@@ -339,9 +339,9 @@
         "valid": true
       },
       "on": {
-        "date": "2027-01-01 11:29",
-        "count": 20,
-        "checklist": "https://ebird.org/checklist/S421890649",
+        "date": "2027-01-01 16:16",
+        "count": null,
+        "checklist": "https://ebird.org/checklist/S422010140",
         "notable": false,
         "reviewed": false,
         "valid": true
@@ -369,9 +369,9 @@
       "scientific_name": "Spizelloides arborea",
       "west": null,
       "east": {
-        "date": "2026-12-31 09:03",
+        "date": "2027-01-01 09:46",
         "count": 2,
-        "checklist": "https://ebird.org/checklist/S421515581",
+        "checklist": "https://ebird.org/checklist/S422037442",
         "notable": false,
         "reviewed": false,
         "valid": true
@@ -441,33 +441,33 @@
       "name": "Bald Eagle",
       "scientific_name": "Haliaeetus leucocephalus",
       "west": {
-        "date": "2026-12-28 12:57",
-        "count": 1,
-        "checklist": "https://ebird.org/checklist/S420663593",
+        "date": "2027-01-01 15:30",
+        "count": 4,
+        "checklist": "https://ebird.org/checklist/S422038040",
         "notable": false,
         "reviewed": false,
         "valid": true
       },
       "east": {
-        "date": "2026-12-31 09:03",
+        "date": "2027-01-01 09:46",
         "count": 1,
-        "checklist": "https://ebird.org/checklist/S421515581",
+        "checklist": "https://ebird.org/checklist/S422037442",
         "notable": false,
         "reviewed": false,
         "valid": true
       },
       "ab": {
-        "date": "2026-12-31 11:28",
-        "count": 1,
-        "checklist": "https://ebird.org/checklist/S421564574",
+        "date": "2027-01-01 16:18",
+        "count": 3,
+        "checklist": "https://ebird.org/checklist/S422012456",
         "notable": false,
         "reviewed": false,
         "valid": true
       },
       "sk": {
-        "date": "2026-12-11 13:01",
+        "date": "2027-01-01 16:05",
         "count": 1,
-        "checklist": "https://ebird.org/checklist/S416500446",
+        "checklist": "https://ebird.org/checklist/S422006093",
         "notable": false,
         "reviewed": false,
         "valid": true
@@ -599,9 +599,9 @@
       "scientific_name": "Melanitta americana",
       "west": null,
       "east": {
-        "date": "2026-12-31 09:03",
-        "count": 15,
-        "checklist": "https://ebird.org/checklist/S421515581",
+        "date": "2027-01-01 09:46",
+        "count": 6,
+        "checklist": "https://ebird.org/checklist/S422037442",
         "notable": false,
         "reviewed": false,
         "valid": true
@@ -635,25 +635,25 @@
       "west": null,
       "east": null,
       "ab": {
-        "date": "2027-01-01 10:16",
-        "count": 5,
-        "checklist": "https://ebird.org/checklist/S421866596",
+        "date": "2027-01-01 17:16",
+        "count": 4,
+        "checklist": "https://ebird.org/checklist/S422047226",
         "notable": false,
         "reviewed": false,
         "valid": true
       },
       "sk": {
-        "date": "2027-01-01 08:58",
-        "count": 2,
-        "checklist": "https://ebird.org/checklist/S421797288",
+        "date": "2027-01-01 15:51",
+        "count": 1,
+        "checklist": "https://ebird.org/checklist/S422018727",
         "notable": false,
         "reviewed": false,
         "valid": true
       },
       "mb": {
-        "date": "2026-12-31 12:02",
-        "count": 1,
-        "checklist": "https://ebird.org/checklist/S421509870",
+        "date": "2027-01-01 14:28",
+        "count": 4,
+        "checklist": "https://ebird.org/checklist/S422000609",
         "notable": false,
         "reviewed": false,
         "valid": true
@@ -664,41 +664,41 @@
       "name": "Black-capped Chickadee",
       "scientific_name": "Poecile atricapillus",
       "west": {
-        "date": "2026-12-28 12:57",
-        "count": 4,
-        "checklist": "https://ebird.org/checklist/S420663593",
+        "date": "2027-01-01 15:30",
+        "count": 7,
+        "checklist": "https://ebird.org/checklist/S422038040",
         "notable": false,
         "reviewed": false,
         "valid": true
       },
       "east": {
-        "date": "2026-12-31 10:32",
-        "count": 2,
-        "checklist": "https://ebird.org/checklist/S421633119",
+        "date": "2027-01-01 09:46",
+        "count": 17,
+        "checklist": "https://ebird.org/checklist/S422037442",
         "notable": false,
         "reviewed": false,
         "valid": true
       },
       "ab": {
-        "date": "2027-01-01 10:16",
+        "date": "2027-01-01 17:16",
         "count": 2,
-        "checklist": "https://ebird.org/checklist/S421866596",
+        "checklist": "https://ebird.org/checklist/S422047226",
         "notable": false,
         "reviewed": false,
         "valid": true
       },
       "sk": {
-        "date": "2026-12-31 12:59",
-        "count": 8,
-        "checklist": "https://ebird.org/checklist/S421555962",
+        "date": "2027-01-01 16:39",
+        "count": 4,
+        "checklist": "https://ebird.org/checklist/S422030361",
         "notable": false,
         "reviewed": false,
         "valid": true
       },
       "mb": {
-        "date": "2026-12-31 12:02",
-        "count": 4,
-        "checklist": "https://ebird.org/checklist/S421509870",
+        "date": "2027-01-01 14:28",
+        "count": 13,
+        "checklist": "https://ebird.org/checklist/S422000609",
         "notable": false,
         "reviewed": false,
         "valid": true
@@ -794,9 +794,9 @@
         "valid": true
       },
       "sk": {
-        "date": "2026-12-20 09:36",
+        "date": "2027-01-01 11:15",
         "count": 1,
-        "checklist": "https://ebird.org/checklist/S418404762",
+        "checklist": "https://ebird.org/checklist/S421949972",
         "notable": false,
         "reviewed": false,
         "valid": true
@@ -950,9 +950,9 @@
       "name": "Bufflehead",
       "scientific_name": "Bucephala albeola",
       "west": {
-        "date": "2026-12-28 12:57",
+        "date": "2027-01-01 15:30",
         "count": 3,
-        "checklist": "https://ebird.org/checklist/S420663593",
+        "checklist": "https://ebird.org/checklist/S422038040",
         "notable": false,
         "reviewed": false,
         "valid": true
@@ -974,9 +974,9 @@
         "valid": true
       },
       "on": {
-        "date": "2027-01-01 11:29",
-        "count": 3,
-        "checklist": "https://ebird.org/checklist/S421890649",
+        "date": "2027-01-01 16:16",
+        "count": null,
+        "checklist": "https://ebird.org/checklist/S422010140",
         "notable": false,
         "reviewed": false,
         "valid": true
@@ -1038,41 +1038,41 @@
       "name": "Canada Goose",
       "scientific_name": "Branta canadensis",
       "west": {
-        "date": "2026-12-22 11:28",
-        "count": 8,
-        "checklist": "https://ebird.org/checklist/S418948597",
+        "date": "2027-01-01 15:30",
+        "count": 1,
+        "checklist": "https://ebird.org/checklist/S422038040",
         "notable": false,
         "reviewed": false,
         "valid": true
       },
       "east": {
-        "date": "2026-12-31 10:32",
-        "count": 78,
-        "checklist": "https://ebird.org/checklist/S421633119",
+        "date": "2027-01-01 09:46",
+        "count": 80,
+        "checklist": "https://ebird.org/checklist/S422037442",
         "notable": false,
         "reviewed": false,
         "valid": true
       },
       "ab": {
-        "date": "2027-01-01 10:16",
-        "count": 100,
-        "checklist": "https://ebird.org/checklist/S421866596",
+        "date": "2027-01-01 17:16",
+        "count": 3,
+        "checklist": "https://ebird.org/checklist/S422047226",
         "notable": false,
         "reviewed": false,
         "valid": true
       },
       "sk": {
-        "date": "2027-01-01 08:58",
-        "count": 600,
-        "checklist": "https://ebird.org/checklist/S421797288",
+        "date": "2027-01-01 16:39",
+        "count": 140,
+        "checklist": "https://ebird.org/checklist/S422030361",
         "notable": false,
         "reviewed": false,
         "valid": true
       },
       "mb": {
-        "date": "2026-12-31 12:02",
-        "count": 1,
-        "checklist": "https://ebird.org/checklist/S421509870",
+        "date": "2027-01-01 14:28",
+        "count": 2,
+        "checklist": "https://ebird.org/checklist/S422000609",
         "notable": false,
         "reviewed": false,
         "valid": true
@@ -1175,17 +1175,17 @@
         "valid": true
       },
       "ab": {
-        "date": "2027-01-01 10:16",
-        "count": 4,
-        "checklist": "https://ebird.org/checklist/S421866596",
+        "date": "2027-01-01 16:18",
+        "count": 1,
+        "checklist": "https://ebird.org/checklist/S422012456",
         "notable": false,
         "reviewed": false,
         "valid": true
       },
       "sk": {
-        "date": "2027-01-01 08:58",
-        "count": 3,
-        "checklist": "https://ebird.org/checklist/S421797288",
+        "date": "2027-01-01 16:39",
+        "count": 7,
+        "checklist": "https://ebird.org/checklist/S422030361",
         "notable": false,
         "reviewed": false,
         "valid": true
@@ -1220,9 +1220,9 @@
         "valid": true
       },
       "east": {
-        "date": "2027-01-01 09:13",
-        "count": 1,
-        "checklist": "https://ebird.org/checklist/S421756038",
+        "date": "2027-01-01 09:46",
+        "count": 4,
+        "checklist": "https://ebird.org/checklist/S422037442",
         "notable": false,
         "reviewed": false,
         "valid": true
@@ -1257,9 +1257,9 @@
         "valid": true
       },
       "ab": {
-        "date": "2026-12-30 14:36",
-        "count": 3,
-        "checklist": "https://ebird.org/checklist/S421310907",
+        "date": "2027-01-01 16:18",
+        "count": 1,
+        "checklist": "https://ebird.org/checklist/S422012456",
         "notable": false,
         "reviewed": false,
         "valid": true
@@ -1317,25 +1317,25 @@
       "scientific_name": "Corvus corax",
       "west": null,
       "east": {
-        "date": "2027-01-01 09:13",
-        "count": 13,
-        "checklist": "https://ebird.org/checklist/S421756038",
+        "date": "2027-01-01 09:46",
+        "count": 1,
+        "checklist": "https://ebird.org/checklist/S422037442",
         "notable": false,
         "reviewed": false,
         "valid": true
       },
       "ab": {
-        "date": "2027-01-01 10:16",
-        "count": 10,
-        "checklist": "https://ebird.org/checklist/S421866596",
+        "date": "2027-01-01 17:16",
+        "count": 3,
+        "checklist": "https://ebird.org/checklist/S422047226",
         "notable": false,
         "reviewed": false,
         "valid": true
       },
       "sk": {
-        "date": "2026-12-29 11:06",
+        "date": "2027-01-01 15:54",
         "count": 1,
-        "checklist": "https://ebird.org/checklist/S420926660",
+        "checklist": "https://ebird.org/checklist/S422043012",
         "notable": false,
         "reviewed": false,
         "valid": true
@@ -1349,9 +1349,9 @@
         "valid": true
       },
       "on": {
-        "date": "2026-12-30 08:13",
+        "date": "2027-01-01 11:08",
         "count": 1,
-        "checklist": "https://ebird.org/checklist/S421630422",
+        "checklist": "https://ebird.org/checklist/S422009593",
         "notable": false,
         "reviewed": false,
         "valid": true
@@ -1462,17 +1462,17 @@
         "valid": true
       },
       "east": {
-        "date": "2026-12-27 07:36",
-        "count": 2,
-        "checklist": "https://ebird.org/checklist/S420186786",
+        "date": "2027-01-01 09:46",
+        "count": 1,
+        "checklist": "https://ebird.org/checklist/S422037442",
         "notable": false,
         "reviewed": false,
         "valid": true
       },
       "on": {
-        "date": "2026-12-30 15:53",
-        "count": 3,
-        "checklist": "https://ebird.org/checklist/S421283817",
+        "date": "2027-01-01 11:08",
+        "count": 4,
+        "checklist": "https://ebird.org/checklist/S422009593",
         "notable": false,
         "reviewed": false,
         "valid": true
@@ -1557,7 +1557,14 @@
       "id": "dowwoo",
       "name": "Downy Woodpecker",
       "scientific_name": "Dryobates pubescens",
-      "west": null,
+      "west": {
+        "date": "2027-01-01 15:30",
+        "count": 1,
+        "checklist": "https://ebird.org/checklist/S422038040",
+        "notable": false,
+        "reviewed": false,
+        "valid": true
+      },
       "east": {
         "date": "2026-12-26 08:55",
         "count": 1,
@@ -1567,9 +1574,9 @@
         "valid": true
       },
       "ab": {
-        "date": "2026-12-31 11:28",
+        "date": "2027-01-01 15:23",
         "count": 1,
-        "checklist": "https://ebird.org/checklist/S421564574",
+        "checklist": "https://ebird.org/checklist/S422012468",
         "notable": false,
         "reviewed": false,
         "valid": true
@@ -1583,9 +1590,9 @@
         "valid": true
       },
       "mb": {
-        "date": "2026-12-31 11:24",
-        "count": 1,
-        "checklist": "https://ebird.org/checklist/S421521613",
+        "date": "2027-01-01 14:28",
+        "count": 2,
+        "checklist": "https://ebird.org/checklist/S422000609",
         "notable": false,
         "reviewed": false,
         "valid": true
@@ -1628,9 +1635,9 @@
       "name": "Dunlin",
       "scientific_name": "Calidris alpina",
       "west": {
-        "date": "2026-12-31 15:44",
-        "count": 200,
-        "checklist": "https://ebird.org/checklist/S421601664",
+        "date": "2026-12-31 17:03",
+        "count": 5000,
+        "checklist": "https://ebird.org/checklist/S422104893",
         "notable": false,
         "reviewed": false,
         "valid": true
@@ -1664,9 +1671,9 @@
       "name": "European Starling",
       "scientific_name": "Sturnus vulgaris",
       "west": {
-        "date": "2026-12-25 11:00",
-        "count": 1,
-        "checklist": "https://ebird.org/checklist/S419667027",
+        "date": "2027-01-01 15:30",
+        "count": 10,
+        "checklist": "https://ebird.org/checklist/S422038040",
         "notable": false,
         "reviewed": false,
         "valid": true
@@ -1748,9 +1755,9 @@
       "name": "Fox Sparrow",
       "scientific_name": "Passerella iliaca",
       "west": {
-        "date": "2026-12-28 12:57",
-        "count": 2,
-        "checklist": "https://ebird.org/checklist/S420663593",
+        "date": "2027-01-01 15:30",
+        "count": 1,
+        "checklist": "https://ebird.org/checklist/S422038040",
         "notable": false,
         "reviewed": false,
         "valid": true
@@ -1837,9 +1844,9 @@
       "name": "Glaucous-winged Gull",
       "scientific_name": "Larus glaucescens",
       "west": {
-        "date": "2026-12-29 15:07",
-        "count": null,
-        "checklist": "https://ebird.org/checklist/S421068018",
+        "date": "2026-12-31 17:03",
+        "count": 50,
+        "checklist": "https://ebird.org/checklist/S422104893",
         "notable": false,
         "reviewed": false,
         "valid": true
@@ -1851,17 +1858,17 @@
       "name": "Golden-crowned Kinglet",
       "scientific_name": "Regulus satrapa",
       "west": {
-        "date": "2026-12-23 11:02",
-        "count": 1,
-        "checklist": "https://ebird.org/checklist/S419167888",
+        "date": "2027-01-01 15:30",
+        "count": 7,
+        "checklist": "https://ebird.org/checklist/S422038040",
         "notable": false,
         "reviewed": false,
         "valid": true
       },
       "east": {
-        "date": "2026-12-29 08:26",
-        "count": 2,
-        "checklist": "https://ebird.org/checklist/S420855649",
+        "date": "2027-01-01 09:46",
+        "count": 1,
+        "checklist": "https://ebird.org/checklist/S422037442",
         "notable": false,
         "reviewed": false,
         "valid": true
@@ -1904,9 +1911,17 @@
       "west": null,
       "east": null,
       "sk": {
-        "date": "2026-12-19 15:35",
+        "date": "2027-01-01 11:21",
         "count": 10,
-        "checklist": "https://ebird.org/checklist/S418237367",
+        "checklist": "https://ebird.org/checklist/S421916156",
+        "notable": false,
+        "reviewed": false,
+        "valid": true
+      },
+      "mb": {
+        "date": "2027-01-01 14:28",
+        "count": 8,
+        "checklist": "https://ebird.org/checklist/S422000609",
         "notable": false,
         "reviewed": false,
         "valid": true
@@ -1955,9 +1970,9 @@
       "name": "Great Blue Heron",
       "scientific_name": "Ardea herodias",
       "west": {
-        "date": "2026-12-28 12:57",
-        "count": 9,
-        "checklist": "https://ebird.org/checklist/S420663593",
+        "date": "2027-01-01 15:30",
+        "count": 13,
+        "checklist": "https://ebird.org/checklist/S422038040",
         "notable": false,
         "reviewed": false,
         "valid": true
@@ -2037,9 +2052,9 @@
         "valid": true
       },
       "east": {
-        "date": "2026-12-31 09:03",
-        "count": 6,
-        "checklist": "https://ebird.org/checklist/S421515581",
+        "date": "2027-01-01 09:46",
+        "count": 23,
+        "checklist": "https://ebird.org/checklist/S422037442",
         "notable": false,
         "reviewed": false,
         "valid": true
@@ -2089,9 +2104,9 @@
         "valid": true
       },
       "east": {
-        "date": "2026-12-31 09:03",
-        "count": 3,
-        "checklist": "https://ebird.org/checklist/S421515581",
+        "date": "2027-01-01 09:46",
+        "count": 2,
+        "checklist": "https://ebird.org/checklist/S422037442",
         "notable": false,
         "reviewed": false,
         "valid": true
@@ -2112,33 +2127,33 @@
       "west": null,
       "east": null,
       "ab": {
-        "date": "2027-01-01 10:16",
+        "date": "2027-01-01 15:23",
         "count": 1,
-        "checklist": "https://ebird.org/checklist/S421866596",
+        "checklist": "https://ebird.org/checklist/S422012468",
         "notable": false,
         "reviewed": false,
         "valid": true
       },
       "sk": {
-        "date": "2026-12-29 14:46",
+        "date": "2027-01-01 11:15",
         "count": 1,
-        "checklist": "https://ebird.org/checklist/S421001804",
+        "checklist": "https://ebird.org/checklist/S421949972",
         "notable": false,
         "reviewed": false,
         "valid": true
       },
       "mb": {
-        "date": "2026-12-31 11:24",
+        "date": "2027-01-01 14:28",
         "count": 1,
-        "checklist": "https://ebird.org/checklist/S421521613",
+        "checklist": "https://ebird.org/checklist/S422000609",
         "notable": false,
         "reviewed": false,
         "valid": true
       },
       "on": {
-        "date": "2026-12-26 17:07",
+        "date": "2027-01-01 11:08",
         "count": 1,
-        "checklist": "https://ebird.org/checklist/S421625682",
+        "checklist": "https://ebird.org/checklist/S422009593",
         "notable": false,
         "reviewed": false,
         "valid": true
@@ -2190,9 +2205,9 @@
         "valid": true
       },
       "on": {
-        "date": "2027-01-01 11:29",
-        "count": 2,
-        "checklist": "https://ebird.org/checklist/S421890649",
+        "date": "2027-01-01 16:16",
+        "count": null,
+        "checklist": "https://ebird.org/checklist/S422010140",
         "notable": false,
         "reviewed": false,
         "valid": true
@@ -2232,9 +2247,9 @@
       "name": "House Finch",
       "scientific_name": "Haemorhous mexicanus",
       "west": {
-        "date": "2026-12-22 11:28",
-        "count": 3,
-        "checklist": "https://ebird.org/checklist/S418948597",
+        "date": "2027-01-01 15:30",
+        "count": 5,
+        "checklist": "https://ebird.org/checklist/S422038040",
         "notable": false,
         "reviewed": false,
         "valid": true
@@ -2287,9 +2302,9 @@
       },
       "east": null,
       "ab": {
-        "date": "2026-12-31 12:14",
-        "count": 5,
-        "checklist": "https://ebird.org/checklist/S421541902",
+        "date": "2027-01-01 10:16",
+        "count": 1,
+        "checklist": "https://ebird.org/checklist/S421991316",
         "notable": false,
         "reviewed": false,
         "valid": true
@@ -2325,9 +2340,9 @@
       "scientific_name": "Larus glaucoides",
       "west": null,
       "east": {
-        "date": "2027-01-01 09:13",
-        "count": 2,
-        "checklist": "https://ebird.org/checklist/S421756038",
+        "date": "2027-01-01 09:46",
+        "count": 1,
+        "checklist": "https://ebird.org/checklist/S422037442",
         "notable": false,
         "reviewed": false,
         "valid": true
@@ -2376,9 +2391,9 @@
       "name": "Killdeer",
       "scientific_name": "Charadrius vociferus",
       "west": {
-        "date": "2026-12-19 14:16",
-        "count": 1,
-        "checklist": "https://ebird.org/checklist/S418202962",
+        "date": "2026-12-31 17:03",
+        "count": 30,
+        "checklist": "https://ebird.org/checklist/S422104893",
         "notable": false,
         "reviewed": false,
         "valid": true
@@ -2404,9 +2419,9 @@
       "name": "Lesser Scaup",
       "scientific_name": "Aythya affinis",
       "west": {
-        "date": "2026-12-28 12:57",
-        "count": 9,
-        "checklist": "https://ebird.org/checklist/S420663593",
+        "date": "2027-01-01 15:30",
+        "count": 7,
+        "checklist": "https://ebird.org/checklist/S422038040",
         "notable": false,
         "reviewed": false,
         "valid": true
@@ -2435,9 +2450,9 @@
       "scientific_name": "Clangula hyemalis",
       "west": null,
       "east": {
-        "date": "2027-01-01 09:13",
-        "count": 3,
-        "checklist": "https://ebird.org/checklist/S421756038",
+        "date": "2027-01-01 09:46",
+        "count": 1,
+        "checklist": "https://ebird.org/checklist/S422037442",
         "notable": false,
         "reviewed": false,
         "valid": true
@@ -2463,33 +2478,33 @@
       "name": "Mallard",
       "scientific_name": "Anas platyrhynchos",
       "west": {
-        "date": "2026-12-25 11:00",
-        "count": 1,
-        "checklist": "https://ebird.org/checklist/S419667027",
+        "date": "2027-01-01 15:30",
+        "count": 3,
+        "checklist": "https://ebird.org/checklist/S422038040",
         "notable": false,
         "reviewed": false,
         "valid": true
       },
       "east": {
-        "date": "2026-12-31 08:21",
-        "count": 4,
-        "checklist": "https://ebird.org/checklist/S421453845",
+        "date": "2027-01-01 09:46",
+        "count": 1,
+        "checklist": "https://ebird.org/checklist/S422037442",
         "notable": false,
         "reviewed": false,
         "valid": true
       },
       "ab": {
-        "date": "2027-01-01 10:16",
-        "count": 75,
-        "checklist": "https://ebird.org/checklist/S421866596",
+        "date": "2027-01-01 17:16",
+        "count": null,
+        "checklist": "https://ebird.org/checklist/S422047226",
         "notable": false,
         "reviewed": false,
         "valid": true
       },
       "sk": {
-        "date": "2027-01-01 08:58",
-        "count": 60,
-        "checklist": "https://ebird.org/checklist/S421797288",
+        "date": "2027-01-01 15:54",
+        "count": null,
+        "checklist": "https://ebird.org/checklist/S422043012",
         "notable": false,
         "reviewed": false,
         "valid": true
@@ -2556,9 +2571,9 @@
         "valid": true
       },
       "ab": {
-        "date": "2026-12-31 12:14",
+        "date": "2027-01-01 15:23",
         "count": 1,
-        "checklist": "https://ebird.org/checklist/S421541902",
+        "checklist": "https://ebird.org/checklist/S422012468",
         "notable": false,
         "reviewed": false,
         "valid": true
@@ -2617,9 +2632,9 @@
       "west": null,
       "east": null,
       "on": {
-        "date": "2027-01-01 11:29",
+        "date": "2027-01-01 16:16",
         "count": 2,
-        "checklist": "https://ebird.org/checklist/S421890649",
+        "checklist": "https://ebird.org/checklist/S422010140",
         "notable": false,
         "reviewed": false,
         "valid": true
@@ -2676,25 +2691,25 @@
       "name": "Northern Flicker",
       "scientific_name": "Colaptes auratus",
       "west": {
-        "date": "2026-12-28 12:57",
-        "count": 3,
-        "checklist": "https://ebird.org/checklist/S420663593",
+        "date": "2027-01-01 15:30",
+        "count": 1,
+        "checklist": "https://ebird.org/checklist/S422038040",
         "notable": false,
         "reviewed": false,
         "valid": true
       },
       "east": {
-        "date": "2026-12-31 09:03",
-        "count": 3,
-        "checklist": "https://ebird.org/checklist/S421515581",
+        "date": "2027-01-01 09:46",
+        "count": 2,
+        "checklist": "https://ebird.org/checklist/S422037442",
         "notable": false,
         "reviewed": false,
         "valid": true
       },
       "ab": {
-        "date": "2027-01-01 10:16",
-        "count": 1,
-        "checklist": "https://ebird.org/checklist/S421866596",
+        "date": "2027-01-01 17:16",
+        "count": 2,
+        "checklist": "https://ebird.org/checklist/S422047226",
         "notable": false,
         "reviewed": false,
         "valid": true
@@ -2703,14 +2718,6 @@
         "date": "2026-12-27 08:39",
         "count": 1,
         "checklist": "https://ebird.org/checklist/S420355212",
-        "notable": false,
-        "reviewed": false,
-        "valid": true
-      },
-      "mb": {
-        "date": "2026-12-02 14:39",
-        "count": 1,
-        "checklist": "https://ebird.org/checklist/S414641187",
         "notable": false,
         "reviewed": false,
         "valid": true
@@ -2730,9 +2737,9 @@
       "scientific_name": "Morus bassanus",
       "west": null,
       "east": {
-        "date": "2026-12-24 07:44",
-        "count": 4,
-        "checklist": "https://ebird.org/checklist/S419341932",
+        "date": "2027-01-01 09:13",
+        "count": 1,
+        "checklist": "https://ebird.org/checklist/S421756038",
         "notable": false,
         "reviewed": false,
         "valid": true
@@ -2772,9 +2779,9 @@
       "name": "Northern Pintail",
       "scientific_name": "Anas acuta",
       "west": {
-        "date": "2026-12-31 15:44",
-        "count": 60,
-        "checklist": "https://ebird.org/checklist/S421601664",
+        "date": "2027-01-01 15:30",
+        "count": 9,
+        "checklist": "https://ebird.org/checklist/S422038040",
         "notable": false,
         "reviewed": false,
         "valid": true
@@ -2867,9 +2874,9 @@
       "name": "Pacific Wren",
       "scientific_name": "Nannus pacificus",
       "west": {
-        "date": "2026-12-28 12:57",
+        "date": "2027-01-01 15:30",
         "count": 1,
-        "checklist": "https://ebird.org/checklist/S420663593",
+        "checklist": "https://ebird.org/checklist/S422038040",
         "notable": false,
         "reviewed": false,
         "valid": true
@@ -2903,9 +2910,9 @@
       "name": "Pied-billed Grebe",
       "scientific_name": "Podilymbus podiceps",
       "west": {
-        "date": "2026-12-21 14:45",
-        "count": 4,
-        "checklist": "https://ebird.org/checklist/S418741766",
+        "date": "2027-01-01 15:30",
+        "count": 1,
+        "checklist": "https://ebird.org/checklist/S422038040",
         "notable": false,
         "reviewed": false,
         "valid": true
@@ -2964,9 +2971,9 @@
       "scientific_name": "Spinus pinus",
       "west": null,
       "east": {
-        "date": "2026-12-29 08:26",
-        "count": 12,
-        "checklist": "https://ebird.org/checklist/S420855649",
+        "date": "2027-01-01 09:46",
+        "count": 40,
+        "checklist": "https://ebird.org/checklist/S422037442",
         "notable": false,
         "reviewed": false,
         "valid": true
@@ -3022,9 +3029,9 @@
         "valid": true
       },
       "sk": {
-        "date": "2026-12-27 08:43",
-        "count": 2,
-        "checklist": "https://ebird.org/checklist/S420237495",
+        "date": "2027-01-01 11:21",
+        "count": 8,
+        "checklist": "https://ebird.org/checklist/S421916156",
         "notable": false,
         "reviewed": false,
         "valid": true
@@ -3108,11 +3115,18 @@
       "id": "rebmer",
       "name": "Red-breasted Merganser",
       "scientific_name": "Mergus serrator",
-      "west": null,
+      "west": {
+        "date": "2027-01-01 15:30",
+        "count": 23,
+        "checklist": "https://ebird.org/checklist/S422038040",
+        "notable": false,
+        "reviewed": false,
+        "valid": true
+      },
       "east": {
-        "date": "2027-01-01 09:13",
-        "count": 8,
-        "checklist": "https://ebird.org/checklist/S421756038",
+        "date": "2027-01-01 09:46",
+        "count": 2,
+        "checklist": "https://ebird.org/checklist/S422037442",
         "notable": false,
         "reviewed": false,
         "valid": true
@@ -3140,25 +3154,25 @@
       "scientific_name": "Sitta canadensis",
       "west": null,
       "east": {
-        "date": "2026-12-31 09:03",
-        "count": 3,
-        "checklist": "https://ebird.org/checklist/S421515581",
+        "date": "2027-01-01 09:46",
+        "count": 2,
+        "checklist": "https://ebird.org/checklist/S422037442",
         "notable": false,
         "reviewed": false,
         "valid": true
       },
       "ab": {
-        "date": "2027-01-01 10:16",
+        "date": "2027-01-01 17:16",
         "count": 2,
-        "checklist": "https://ebird.org/checklist/S421866596",
+        "checklist": "https://ebird.org/checklist/S422047226",
         "notable": false,
         "reviewed": false,
         "valid": true
       },
       "sk": {
-        "date": "2027-01-01 08:58",
-        "count": 1,
-        "checklist": "https://ebird.org/checklist/S421797288",
+        "date": "2027-01-01 11:21",
+        "count": 3,
+        "checklist": "https://ebird.org/checklist/S421916156",
         "notable": false,
         "reviewed": false,
         "valid": true
@@ -3258,9 +3272,9 @@
       "name": "Red-winged Blackbird",
       "scientific_name": "Agelaius phoeniceus",
       "west": {
-        "date": "2026-12-22 11:28",
-        "count": 2,
-        "checklist": "https://ebird.org/checklist/S418948597",
+        "date": "2027-01-01 15:30",
+        "count": 3,
+        "checklist": "https://ebird.org/checklist/S422038040",
         "notable": false,
         "reviewed": false,
         "valid": true
@@ -3326,9 +3340,9 @@
         "valid": true
       },
       "east": {
-        "date": "2026-12-30 13:40",
-        "count": 10,
-        "checklist": "https://ebird.org/checklist/S421307938",
+        "date": "2027-01-01 09:46",
+        "count": 1,
+        "checklist": "https://ebird.org/checklist/S422037442",
         "notable": false,
         "reviewed": false,
         "valid": true
@@ -3341,14 +3355,6 @@
         "reviewed": true,
         "valid": true
       },
-      "mb": {
-        "date": "2026-12-02 14:39",
-        "count": 2,
-        "checklist": "https://ebird.org/checklist/S414641187",
-        "notable": false,
-        "reviewed": false,
-        "valid": true
-      },
       "on": {
         "date": "2027-01-01 11:29",
         "count": 6,
@@ -3358,11 +3364,11 @@
         "valid": true
       },
       "qc": {
-        "date": "2026-12-27 14:05",
-        "count": 24,
-        "checklist": "https://ebird.org/checklist/S420355445",
+        "date": "2027-01-01 12:25",
+        "count": 11,
+        "checklist": "https://ebird.org/checklist/S421878989",
         "notable": false,
-        "reviewed": false,
+        "reviewed": true,
         "valid": true
       },
       "nb": {
@@ -3447,33 +3453,33 @@
         "valid": true
       },
       "east": {
-        "date": "2026-12-30 07:49",
-        "count": 16,
-        "checklist": "https://ebird.org/checklist/S421143205",
+        "date": "2027-01-01 09:46",
+        "count": 5,
+        "checklist": "https://ebird.org/checklist/S422037442",
         "notable": false,
         "reviewed": false,
         "valid": true
       },
       "ab": {
-        "date": "2026-12-30 12:40",
-        "count": 11,
-        "checklist": "https://ebird.org/checklist/S421277763",
+        "date": "2027-01-01 10:16",
+        "count": 1,
+        "checklist": "https://ebird.org/checklist/S421991316",
         "notable": false,
         "reviewed": false,
         "valid": true
       },
       "sk": {
-        "date": "2027-01-01 08:58",
-        "count": 8,
-        "checklist": "https://ebird.org/checklist/S421797288",
+        "date": "2027-01-01 15:51",
+        "count": 14,
+        "checklist": "https://ebird.org/checklist/S422018727",
         "notable": false,
         "reviewed": false,
         "valid": true
       },
       "mb": {
-        "date": "2026-12-31 11:24",
-        "count": 6,
-        "checklist": "https://ebird.org/checklist/S421521613",
+        "date": "2027-01-01 14:28",
+        "count": 5,
+        "checklist": "https://ebird.org/checklist/S422000609",
         "notable": false,
         "reviewed": false,
         "valid": true
@@ -3555,9 +3561,9 @@
         "valid": true
       },
       "mb": {
-        "date": "2026-12-31 11:24",
+        "date": "2027-01-01 14:05",
         "count": 1,
-        "checklist": "https://ebird.org/checklist/S421521613",
+        "checklist": "https://ebird.org/checklist/S421917413",
         "notable": false,
         "reviewed": false,
         "valid": true
@@ -3568,9 +3574,9 @@
       "name": "Ruby-crowned Kinglet",
       "scientific_name": "Corthylio calendula",
       "west": {
-        "date": "2026-12-28 12:57",
-        "count": 3,
-        "checklist": "https://ebird.org/checklist/S420663593",
+        "date": "2027-01-01 15:30",
+        "count": 6,
+        "checklist": "https://ebird.org/checklist/S422038040",
         "notable": false,
         "reviewed": false,
         "valid": true
@@ -3583,9 +3589,9 @@
       "scientific_name": "Bonasa umbellus",
       "west": null,
       "east": {
-        "date": "2026-12-19 10:00",
+        "date": "2027-01-01 09:46",
         "count": 1,
-        "checklist": "https://ebird.org/checklist/S418099768",
+        "checklist": "https://ebird.org/checklist/S422037442",
         "notable": false,
         "reviewed": false,
         "valid": true
@@ -3653,9 +3659,23 @@
       "name": "Short-billed Gull",
       "scientific_name": "Larus brachyrhynchus",
       "west": {
-        "date": "2026-12-29 15:07",
-        "count": null,
-        "checklist": "https://ebird.org/checklist/S421068018",
+        "date": "2026-12-31 17:03",
+        "count": 500,
+        "checklist": "https://ebird.org/checklist/S422104893",
+        "notable": false,
+        "reviewed": false,
+        "valid": true
+      },
+      "east": null
+    },
+    {
+      "id": "sheowl",
+      "name": "Short-eared Owl",
+      "scientific_name": "Asio flammeus",
+      "west": {
+        "date": "2027-01-01 15:30",
+        "count": 1,
+        "checklist": "https://ebird.org/checklist/S422038040",
         "notable": false,
         "reviewed": false,
         "valid": true
@@ -3711,17 +3731,17 @@
       "name": "Song Sparrow",
       "scientific_name": "Melospiza melodia",
       "west": {
-        "date": "2026-12-28 12:57",
+        "date": "2027-01-01 15:30",
         "count": 8,
-        "checklist": "https://ebird.org/checklist/S420663593",
+        "checklist": "https://ebird.org/checklist/S422038040",
         "notable": false,
         "reviewed": false,
         "valid": true
       },
       "east": {
-        "date": "2026-12-31 13:05",
-        "count": 2,
-        "checklist": "https://ebird.org/checklist/S421572777",
+        "date": "2027-01-01 09:46",
+        "count": 3,
+        "checklist": "https://ebird.org/checklist/S422037442",
         "notable": false,
         "reviewed": false,
         "valid": true
@@ -3756,9 +3776,9 @@
       "name": "Spotted Towhee",
       "scientific_name": "Pipilo maculatus",
       "west": {
-        "date": "2026-12-31 15:44",
-        "count": 1,
-        "checklist": "https://ebird.org/checklist/S421601664",
+        "date": "2027-01-01 15:30",
+        "count": 10,
+        "checklist": "https://ebird.org/checklist/S422038040",
         "notable": false,
         "reviewed": false,
         "valid": true
@@ -3916,9 +3936,9 @@
       "name": "Virginia Rail",
       "scientific_name": "Rallus limicola",
       "west": {
-        "date": "2026-12-28 12:57",
-        "count": 3,
-        "checklist": "https://ebird.org/checklist/S420663593",
+        "date": "2027-01-01 15:30",
+        "count": 1,
+        "checklist": "https://ebird.org/checklist/S422038040",
         "notable": false,
         "reviewed": false,
         "valid": true
@@ -3932,9 +3952,9 @@
       "west": null,
       "east": null,
       "sk": {
-        "date": "2027-01-01 08:58",
+        "date": "2027-01-01 11:21",
         "count": 1,
-        "checklist": "https://ebird.org/checklist/S421797288",
+        "checklist": "https://ebird.org/checklist/S421916156",
         "notable": true,
         "reviewed": true,
         "valid": true
@@ -3945,9 +3965,9 @@
       "name": "Western Marsh Wren",
       "scientific_name": "Cistothorus paludicola",
       "west": {
-        "date": "2026-12-28 12:57",
-        "count": 2,
-        "checklist": "https://ebird.org/checklist/S420663593",
+        "date": "2027-01-01 15:30",
+        "count": 1,
+        "checklist": "https://ebird.org/checklist/S422038040",
         "notable": false,
         "reviewed": false,
         "valid": true
@@ -3989,25 +4009,25 @@
       "west": null,
       "east": null,
       "ab": {
-        "date": "2026-12-31 11:28",
-        "count": 2,
-        "checklist": "https://ebird.org/checklist/S421564574",
+        "date": "2027-01-01 16:18",
+        "count": 1,
+        "checklist": "https://ebird.org/checklist/S422012456",
         "notable": false,
         "reviewed": false,
         "valid": true
       },
       "sk": {
-        "date": "2026-12-31 12:59",
+        "date": "2027-01-01 16:39",
         "count": 1,
-        "checklist": "https://ebird.org/checklist/S421555962",
+        "checklist": "https://ebird.org/checklist/S422030361",
         "notable": false,
         "reviewed": false,
         "valid": true
       },
       "mb": {
-        "date": "2026-12-31 12:02",
-        "count": 2,
-        "checklist": "https://ebird.org/checklist/S421509870",
+        "date": "2027-01-01 14:28",
+        "count": 4,
+        "checklist": "https://ebird.org/checklist/S422000609",
         "notable": false,
         "reviewed": false,
         "valid": true
@@ -4374,107 +4394,107 @@
   "sources": [
     {
       "url": "https://api.ebird.org/v2/ref/hotspot/CA-BC?fmt=json",
-      "retrieved_at": "2027-01-01T18:19:24Z",
-      "response_sha256": "be6d05063fbb9ce8f9374963064bdf796418e54cd117b09be72f7d094e3eea71",
+      "retrieved_at": "2027-01-02T12:27:58Z",
+      "response_sha256": "9ba9648b3aa2bcea60b8524ea573282976e70d8d52de6cd2e2e864d4008baaae",
       "rows": 6804
     },
     {
       "url": "https://api.ebird.org/v2/ref/hotspot/CA-NS?fmt=json",
-      "retrieved_at": "2027-01-01T18:19:26Z",
-      "response_sha256": "c32ea9487b80dacb126a2ded9ce2a3d7e8034166de1dcfd0228071ccdf31e15b",
+      "retrieved_at": "2027-01-02T12:27:59Z",
+      "response_sha256": "9d5a21a00c6ef962b2c2f40843f3998bbe1711d531cf8e1c521c6f6939a8ae97",
       "rows": 1697
     },
     {
       "url": "https://api.ebird.org/v2/ref/hotspot/CA-AB?fmt=json",
-      "retrieved_at": "2027-01-01T18:19:26Z",
-      "response_sha256": "b77cbad76217b836e974bc6bdf47f9c7c2b9909ccb33217f4278188fb246eeb4",
-      "rows": 1814
+      "retrieved_at": "2027-01-02T12:28:00Z",
+      "response_sha256": "c1a1a9ef374d160390c82fc8a358995531c8ae3de295763cf37d6c39bb3da588",
+      "rows": 1815
     },
     {
       "url": "https://api.ebird.org/v2/ref/hotspot/CA-SK?fmt=json",
-      "retrieved_at": "2027-01-01T18:19:27Z",
-      "response_sha256": "c24e9225b3bd41a41937fe9014412c86381cac42e35c539e2a69bf951bd7bc3a",
+      "retrieved_at": "2027-01-02T12:28:01Z",
+      "response_sha256": "fe30e6053f9ea2c0fbae340c978ae88461ad000aa96797dc11412f5f37ab9724",
       "rows": 1096
     },
     {
       "url": "https://api.ebird.org/v2/ref/hotspot/CA-MB?fmt=json",
-      "retrieved_at": "2027-01-01T18:19:28Z",
-      "response_sha256": "30f04482f6816a50c003faa920be251bfebb02e8af6373885e6c1f1c2671c6c3",
+      "retrieved_at": "2027-01-02T12:28:02Z",
+      "response_sha256": "753c96cce966f6137f6ef43fd7cd148aa9fcc5ffa2dc40cd83f4502fe4898357",
       "rows": 304
     },
     {
       "url": "https://api.ebird.org/v2/ref/hotspot/CA-ON?fmt=json",
-      "retrieved_at": "2027-01-01T18:19:29Z",
-      "response_sha256": "1c8f4b472281e1848ac0fb01ee8c0cbd29c71a4a00eacba723803d2c3439a557",
+      "retrieved_at": "2027-01-02T12:28:03Z",
+      "response_sha256": "c064d05a52253410f728599796ed266d7b6c6b1eb0b0c66285aea28777a18670",
       "rows": 7815
     },
     {
       "url": "https://api.ebird.org/v2/ref/hotspot/CA-QC?fmt=json",
-      "retrieved_at": "2027-01-01T18:19:31Z",
-      "response_sha256": "a81ff9708f2412f6dc52971d66a2e1c6c30d9a51185519cc1870d4bc79259735",
+      "retrieved_at": "2027-01-02T12:28:04Z",
+      "response_sha256": "8fcc43d360a28bc678e1392fa90bac3793914e58ebe7fde2bdd2926e6ae7c8ac",
       "rows": 5155
     },
     {
       "url": "https://api.ebird.org/v2/ref/hotspot/CA-NB?fmt=json",
-      "retrieved_at": "2027-01-01T18:19:31Z",
-      "response_sha256": "f363ff31124b4196526be799d995816327802a062f640d8fbbb811a0bb37a922",
+      "retrieved_at": "2027-01-02T12:28:05Z",
+      "response_sha256": "6746deb654780ff31a1d445694b1e76d636534631e0265caffc73c1302db21b4",
       "rows": 641
     },
     {
       "url": "https://api.ebird.org/v2/ref/hotspot/CA-PE?fmt=json",
-      "retrieved_at": "2027-01-01T18:19:32Z",
-      "response_sha256": "e89d48bb9c784a5eb24d81e59c7b499be93df9cbf24e30feefcb7b3068e777b7",
+      "retrieved_at": "2027-01-02T12:28:06Z",
+      "response_sha256": "7788d9dbae0f40425e4dedbb90b4206b98ae226639e4cb13960278154b5c0891",
       "rows": 153
     },
     {
       "url": "https://api.ebird.org/v2/ref/hotspot/CA-NL?fmt=json",
-      "retrieved_at": "2027-01-01T18:19:34Z",
-      "response_sha256": "f9e1ef00173a4177a642e81a9d32522b722ba389cd1b300f79ff79ea3c3e0f14",
+      "retrieved_at": "2027-01-02T12:28:08Z",
+      "response_sha256": "7d7b5b1fe0ff5997ec86cd7cbed5413523a48dcc7563cc61ba47912c25b1f4a4",
       "rows": 2642
     },
     {
       "url": "https://api.ebird.org/v2/ref/hotspot/CA-YT?fmt=json",
-      "retrieved_at": "2027-01-01T18:19:35Z",
-      "response_sha256": "16d1c170d2b1939bc16ddd58f2b1d8752136868ab0efc452b4a2a5c6cdbb9884",
+      "retrieved_at": "2027-01-02T12:28:09Z",
+      "response_sha256": "48caa84527b55e83bf760235c60c960a35a830a8e07dac5919d11b23c17e89bf",
       "rows": 818
     },
     {
       "url": "https://api.ebird.org/v2/ref/hotspot/CA-NT?fmt=json",
-      "retrieved_at": "2027-01-01T18:19:36Z",
+      "retrieved_at": "2027-01-02T12:28:10Z",
       "response_sha256": "0acdea2b1309d35271cc6c7b4819a999370a32398c34dfe8e9d0f8f9a2d36638",
       "rows": 121
     },
     {
       "url": "https://api.ebird.org/v2/ref/hotspot/CA-NU?fmt=json",
-      "retrieved_at": "2027-01-01T18:19:37Z",
+      "retrieved_at": "2027-01-02T12:28:11Z",
       "response_sha256": "d654703f3581cc91e7a7b4854cea10ef673415a9b738aa70efa2ec52c0813c78",
       "rows": 109
     },
     {
       "url": "https://api.ebird.org/v2/data/obs/L386761/recent?back=30&cat=species&maxResults=10000&includeProvisional=false&sort=date",
-      "retrieved_at": "2027-01-01T18:19:40Z",
-      "response_sha256": "b9fc3af1327a65b377cd4906ee94348a444748308d4d68c7701f449bdcfd7fc8",
-      "rows": 68,
+      "retrieved_at": "2027-01-02T12:28:12Z",
+      "response_sha256": "e35cc66a53fd548453396459a9042bd02fc904ff923273b1e3677f0637767a99",
+      "rows": 71,
       "feed": "recent",
       "scope": "exact hotspot",
       "hotspot_id": "L386761"
     },
     {
       "url": "https://api.ebird.org/v2/data/obs/CA-BC-GV/recent/notable?back=30&maxResults=10000&detail=simple&hotspot=true",
-      "retrieved_at": "2027-01-01T18:19:41Z",
-      "response_sha256": "d512607647f82f09317adc34ce83eaf80d92a90360466fab709d9a8ef7b6ccf4",
-      "rows": 758,
+      "retrieved_at": "2027-01-02T12:28:13Z",
+      "response_sha256": "65777d1f9eb7c5e795b5311a1c5df0f6803fa469fe8ec4c4cfaac88d939a66f4",
+      "rows": 891,
       "feed": "notable",
       "scope": "region filtered to exact hotspot",
       "region": "CA-BC-GV",
       "hotspot_id": "L386761",
       "retained_rows": 0,
-      "excluded_other_locations": 758
+      "excluded_other_locations": 891
     },
     {
       "url": "https://api.ebird.org/v2/data/obs/L151222/recent?back=30&cat=species&maxResults=10000&includeProvisional=false&sort=date",
-      "retrieved_at": "2027-01-01T18:19:41Z",
-      "response_sha256": "892db93d0b453f02e45489d2d77da73cc19ca2dfe54dc3b953f98092adada638",
+      "retrieved_at": "2027-01-02T12:28:14Z",
+      "response_sha256": "7b8b38032b97e50a0fbd738869a8b4cecc8815c12fdc0bc9680cbda505832392",
       "rows": 86,
       "feed": "recent",
       "scope": "exact hotspot",
@@ -4482,20 +4502,20 @@
     },
     {
       "url": "https://api.ebird.org/v2/data/obs/CA-NS-HL/recent/notable?back=30&maxResults=10000&detail=simple&hotspot=true",
-      "retrieved_at": "2027-01-01T18:19:42Z",
-      "response_sha256": "005d2a02a3e7218b6021b5f1e0434e54d29d62001175cdc1a3e72854767d1157",
-      "rows": 93,
+      "retrieved_at": "2027-01-02T12:28:15Z",
+      "response_sha256": "b4dc24140f8c38fe8414dd222e68ced7419369e2360da12b63c6db14e2103f93",
+      "rows": 92,
       "feed": "notable",
       "scope": "region filtered to exact hotspot",
       "region": "CA-NS-HL",
       "hotspot_id": "L151222",
       "retained_rows": 24,
-      "excluded_other_locations": 69
+      "excluded_other_locations": 68
     },
     {
       "url": "https://api.ebird.org/v2/data/obs/L161199/recent?back=30&cat=species&maxResults=10000&includeProvisional=false&sort=date",
-      "retrieved_at": "2027-01-01T18:19:48Z",
-      "response_sha256": "2bee990071b13e16b4fb73a62ac5f56a9d48a65d7fcb7e320ccc640e9fd69a51",
+      "retrieved_at": "2027-01-02T12:28:16Z",
+      "response_sha256": "9a971682f6d8ff0e5375b3e484db19d7896fb6e50d59a881ad28f7b97dcec7c6",
       "rows": 36,
       "feed": "recent",
       "scope": "exact hotspot",
@@ -4503,20 +4523,20 @@
     },
     {
       "url": "https://api.ebird.org/v2/data/obs/CA-AB-SI/recent/notable?back=30&maxResults=10000&detail=simple&hotspot=true",
-      "retrieved_at": "2027-01-01T18:19:49Z",
-      "response_sha256": "51635965a42514ef0bc3482d1d7ac6be03e6748ec46b87727f3fe269f017a100",
-      "rows": 236,
+      "retrieved_at": "2027-01-02T12:28:17Z",
+      "response_sha256": "b5510f831c19cbca3bb0accf09e0ef9eff2b3c454079756710a4c677e259325b",
+      "rows": 239,
       "feed": "notable",
       "scope": "region filtered to exact hotspot",
       "region": "CA-AB-SI",
       "hotspot_id": "L161199",
       "retained_rows": 4,
-      "excluded_other_locations": 232
+      "excluded_other_locations": 235
     },
     {
       "url": "https://api.ebird.org/v2/data/obs/L2239509/recent?back=30&cat=species&maxResults=10000&includeProvisional=false&sort=date",
-      "retrieved_at": "2027-01-01T18:19:50Z",
-      "response_sha256": "cc6a9d6b46854e99d6208342bb76ebf9e78fef9dded0964b92ebf61b95a9cdc3",
+      "retrieved_at": "2027-01-02T12:28:19Z",
+      "response_sha256": "01d5d4a90da584afea91c8b9c612a2c43092dfc666b77e0d204f21a98377c490",
       "rows": 43,
       "feed": "recent",
       "scope": "exact hotspot",
@@ -4524,41 +4544,41 @@
     },
     {
       "url": "https://api.ebird.org/v2/data/obs/CA-SK-SI/recent/notable?back=30&maxResults=10000&detail=simple&hotspot=true",
-      "retrieved_at": "2027-01-01T18:19:51Z",
-      "response_sha256": "b8cc5a7bdb42289ec4e9d984bde4ca5f79ba1e4bad5ee59f09c07c8e1230eea3",
-      "rows": 323,
+      "retrieved_at": "2027-01-02T12:28:20Z",
+      "response_sha256": "272a6d811da0fbac323e1c5399515670b171dcdacf3d423d5e2214ba11e87b5e",
+      "rows": 346,
       "feed": "notable",
       "scope": "region filtered to exact hotspot",
       "region": "CA-SK-SI",
       "hotspot_id": "L2239509",
-      "retained_rows": 176,
-      "excluded_other_locations": 147
+      "retained_rows": 182,
+      "excluded_other_locations": 164
     },
     {
       "url": "https://api.ebird.org/v2/data/obs/L189097/recent?back=30&cat=species&maxResults=10000&includeProvisional=false&sort=date",
-      "retrieved_at": "2027-01-01T18:19:52Z",
-      "response_sha256": "af843552e397b8dfc9f6cdd80ad2d8a5d5918793824c3ac7666c080cf7b35858",
-      "rows": 17,
+      "retrieved_at": "2027-01-02T12:28:21Z",
+      "response_sha256": "ea54699b4ef4dcc219ee9fc3208a065acad556c1d2973af75f632f0909673bad",
+      "rows": 16,
       "feed": "recent",
       "scope": "exact hotspot",
       "hotspot_id": "L189097"
     },
     {
       "url": "https://api.ebird.org/v2/data/obs/CA-MB-EL/recent/notable?back=30&maxResults=10000&detail=simple&hotspot=true",
-      "retrieved_at": "2027-01-01T18:19:53Z",
-      "response_sha256": "f0887e702e6257e1cf3125bcaf214abe54dc7a4c3bd58ea0296a6af358039c06",
-      "rows": 13,
+      "retrieved_at": "2027-01-02T12:28:22Z",
+      "response_sha256": "68ffe0d74eb3eb22081e7510bb0fd72274532fac329e7a2707fcb93d66a02d43",
+      "rows": 14,
       "feed": "notable",
       "scope": "region filtered to exact hotspot",
       "region": "CA-MB-EL",
       "hotspot_id": "L189097",
       "retained_rows": 0,
-      "excluded_other_locations": 13
+      "excluded_other_locations": 14
     },
     {
       "url": "https://api.ebird.org/v2/data/obs/L1794274/recent?back=30&cat=species&maxResults=10000&includeProvisional=false&sort=date",
-      "retrieved_at": "2027-01-01T18:19:58Z",
-      "response_sha256": "2936f00fa891792580d2419a5e53b6a9730c8bf758f1dcebf68e26641bfc3261",
+      "retrieved_at": "2027-01-02T12:28:23Z",
+      "response_sha256": "b217b243c07ac566e3d375d27925ad944807d6b6a3c1229016725a3941f49108",
       "rows": 43,
       "feed": "recent",
       "scope": "exact hotspot",
@@ -4566,20 +4586,20 @@
     },
     {
       "url": "https://api.ebird.org/v2/data/obs/CA-ON-TO/recent/notable?back=30&maxResults=10000&detail=simple&hotspot=true",
-      "retrieved_at": "2027-01-01T18:19:58Z",
-      "response_sha256": "ee4a338dba98018aa8387fe0243ec6d9b6e2e4bb0226521a93b35ba6565e8596",
-      "rows": 260,
+      "retrieved_at": "2027-01-02T12:28:24Z",
+      "response_sha256": "b6f7e55d63d53da69a521d5cdb350e9f4ac083a6e2f67e4f7693053a6a314f47",
+      "rows": 270,
       "feed": "notable",
       "scope": "region filtered to exact hotspot",
       "region": "CA-ON-TO",
       "hotspot_id": "L1794274",
       "retained_rows": 3,
-      "excluded_other_locations": 257
+      "excluded_other_locations": 267
     },
     {
       "url": "https://api.ebird.org/v2/data/obs/L351551/recent?back=30&cat=species&maxResults=10000&includeProvisional=false&sort=date",
-      "retrieved_at": "2027-01-01T18:20:10Z",
-      "response_sha256": "e2979867a742829cc8d9d5a1edecf8988450df765b67901e3236a1da219e5857",
+      "retrieved_at": "2027-01-02T12:28:25Z",
+      "response_sha256": "58f7856463266b3f96520c3326f99b9e47d7965e4b102ea266c18a6f7ade73f0",
       "rows": 35,
       "feed": "recent",
       "scope": "exact hotspot",
@@ -4587,19 +4607,19 @@
     },
     {
       "url": "https://api.ebird.org/v2/data/obs/CA-QC-MR/recent/notable?back=30&maxResults=10000&detail=simple&hotspot=true",
-      "retrieved_at": "2027-01-01T18:20:12Z",
-      "response_sha256": "f79433436c656ff7ef74e8be18ac560dbe0edece1758a45c87643b3048994a9d",
-      "rows": 432,
+      "retrieved_at": "2027-01-02T12:28:26Z",
+      "response_sha256": "23a9dd2c186b2dd808ed4deeb86e041e7efd22fdb5c5411cf62a2b26606320ef",
+      "rows": 441,
       "feed": "notable",
       "scope": "region filtered to exact hotspot",
       "region": "CA-QC-MR",
       "hotspot_id": "L351551",
       "retained_rows": 0,
-      "excluded_other_locations": 432
+      "excluded_other_locations": 441
     },
     {
       "url": "https://api.ebird.org/v2/data/obs/L285886/recent?back=30&cat=species&maxResults=10000&includeProvisional=false&sort=date",
-      "retrieved_at": "2027-01-01T18:20:20Z",
+      "retrieved_at": "2027-01-02T12:28:27Z",
       "response_sha256": "fc1afd219989041f6346b759fdb0812ba646904fa3b5ab32310d536e16935adf",
       "rows": 32,
       "feed": "recent",
@@ -4608,19 +4628,19 @@
     },
     {
       "url": "https://api.ebird.org/v2/data/obs/CA-NB-WE/recent/notable?back=30&maxResults=10000&detail=simple&hotspot=true",
-      "retrieved_at": "2027-01-01T18:20:22Z",
-      "response_sha256": "c45d91a1b16ca630c4c015678cbafa916ee1dea10c4b79f9ed2b075f16c25c40",
-      "rows": 54,
+      "retrieved_at": "2027-01-02T12:28:28Z",
+      "response_sha256": "8eebe15c0630204a0f37ae51bc6b793af4b686bdf10bbc9d6bddf038fa32cd75",
+      "rows": 62,
       "feed": "notable",
       "scope": "region filtered to exact hotspot",
       "region": "CA-NB-WE",
       "hotspot_id": "L285886",
       "retained_rows": 1,
-      "excluded_other_locations": 53
+      "excluded_other_locations": 61
     },
     {
       "url": "https://api.ebird.org/v2/data/obs/L4693338/recent?back=30&cat=species&maxResults=10000&includeProvisional=false&sort=date",
-      "retrieved_at": "2027-01-01T18:20:26Z",
+      "retrieved_at": "2027-01-02T12:28:29Z",
       "response_sha256": "b7b0a4505ed48071a7d53358b3734eb09bce405a5d13077a77964eff83796125",
       "rows": 27,
       "feed": "recent",
@@ -4629,19 +4649,19 @@
     },
     {
       "url": "https://api.ebird.org/v2/data/obs/CA-PE-QU/recent/notable?back=30&maxResults=10000&detail=simple&hotspot=true",
-      "retrieved_at": "2027-01-01T18:20:27Z",
-      "response_sha256": "40fda4b5468a6b5f5c903e834578611cd84c42997245a68d35f30368417e82c0",
-      "rows": 4,
+      "retrieved_at": "2027-01-02T12:28:31Z",
+      "response_sha256": "64001874e1041c84e0e2d2856d7c5af1204d18ee96cd949a2a5298c871d6dd3e",
+      "rows": 5,
       "feed": "notable",
       "scope": "region filtered to exact hotspot",
       "region": "CA-PE-QU",
       "hotspot_id": "L4693338",
       "retained_rows": 1,
-      "excluded_other_locations": 3
+      "excluded_other_locations": 4
     },
     {
       "url": "https://api.ebird.org/v2/data/obs/L23176774/recent?back=30&cat=species&maxResults=10000&includeProvisional=false&sort=date",
-      "retrieved_at": "2027-01-01T18:20:27Z",
+      "retrieved_at": "2027-01-02T12:28:32Z",
       "response_sha256": "656d3279f4f52d6d7a0bf4b2df0261b8f32c706c38cc3cf8de264fce43494ea7",
       "rows": 22,
       "feed": "recent",
@@ -4650,19 +4670,19 @@
     },
     {
       "url": "https://api.ebird.org/v2/data/obs/CA-NL-ON/recent/notable?back=30&maxResults=10000&detail=simple&hotspot=true",
-      "retrieved_at": "2027-01-01T18:20:29Z",
-      "response_sha256": "8c02663db9770dca82e4c8575b9b4e27f3c90eb650fec00b03f4881662d2cfbe",
-      "rows": 289,
+      "retrieved_at": "2027-01-02T12:28:33Z",
+      "response_sha256": "f4a1aa9c0a7f69b556596b1573f071081b11a2125e4aefec964b0a3792781c9a",
+      "rows": 302,
       "feed": "notable",
       "scope": "region filtered to exact hotspot",
       "region": "CA-NL-ON",
       "hotspot_id": "L23176774",
       "retained_rows": 2,
-      "excluded_other_locations": 287
+      "excluded_other_locations": 300
     },
     {
       "url": "https://api.ebird.org/v2/data/obs/L10043046/recent?back=30&cat=species&maxResults=10000&includeProvisional=false&sort=date",
-      "retrieved_at": "2027-01-01T18:20:29Z",
+      "retrieved_at": "2027-01-02T12:28:34Z",
       "response_sha256": "a8f589e119bc34c3f971cd48adc1d1817628140f96c676453528712988b088d2",
       "rows": 2,
       "feed": "recent",
@@ -4671,19 +4691,19 @@
     },
     {
       "url": "https://api.ebird.org/v2/data/obs/CA-YT-YT/recent/notable?back=30&maxResults=10000&detail=simple&hotspot=true",
-      "retrieved_at": "2027-01-01T18:20:33Z",
-      "response_sha256": "f88b86d31b43f8be51d1081a0187bc10fbc26545e371566555d7c76b86c7c4ff",
-      "rows": 34,
+      "retrieved_at": "2027-01-02T12:28:35Z",
+      "response_sha256": "1ad44ab5eeefa28dddb5853d5d2feb5b2d9e75cdbf9cc5d4396a3d11eb651674",
+      "rows": 35,
       "feed": "notable",
       "scope": "region filtered to exact hotspot",
       "region": "CA-YT-YT",
       "hotspot_id": "L10043046",
       "retained_rows": 0,
-      "excluded_other_locations": 34
+      "excluded_other_locations": 35
     },
     {
       "url": "https://api.ebird.org/v2/data/obs/L346160/recent?back=30&cat=species&maxResults=10000&includeProvisional=false&sort=date",
-      "retrieved_at": "2027-01-01T18:20:37Z",
+      "retrieved_at": "2027-01-02T12:28:36Z",
       "response_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
       "rows": 0,
       "feed": "recent",
@@ -4692,7 +4712,7 @@
     },
     {
       "url": "https://api.ebird.org/v2/data/obs/CA-NT-FS/recent/notable?back=30&maxResults=10000&detail=simple&hotspot=true",
-      "retrieved_at": "2027-01-01T18:20:39Z",
+      "retrieved_at": "2027-01-02T12:28:37Z",
       "response_sha256": "3002bf36bfdfb2584ac82577a1f37ed3dd6959369be04f4f13c35082fbcdaa6f",
       "rows": 9,
       "feed": "notable",
@@ -4704,7 +4724,7 @@
     },
     {
       "url": "https://api.ebird.org/v2/data/obs/L346299/recent?back=30&cat=species&maxResults=10000&includeProvisional=false&sort=date",
-      "retrieved_at": "2027-01-01T18:20:47Z",
+      "retrieved_at": "2027-01-02T12:28:38Z",
       "response_sha256": "76d75767b4c9f6cf1fa978c357292c10347b74d86ec32678de40b1ab161b1a21",
       "rows": 6,
       "feed": "recent",
@@ -4713,8 +4733,8 @@
     },
     {
       "url": "https://api.ebird.org/v2/data/obs/CA-NU-QK/recent/notable?back=30&maxResults=10000&detail=simple&hotspot=true",
-      "retrieved_at": "2027-01-01T18:20:49Z",
-      "response_sha256": "b928257bccfa77ae2ead1265bac8ba36057cc88ee51f06edc2b38771f992afdc",
+      "retrieved_at": "2027-01-02T12:28:39Z",
+      "response_sha256": "946da3ca1ddb45b370e2c22b604975d9066cbfd45d381c795523e389a170cae0",
       "rows": 9,
       "feed": "notable",
       "scope": "region filtered to exact hotspot",
